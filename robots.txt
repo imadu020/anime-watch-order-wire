@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anime-watch-order-wire.pages.dev/sitemap.xml

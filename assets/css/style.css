@@ -1,0 +1,43 @@
+/* Anime Watch-Order Wire — hard deep violet-indigo #4527A0 on pure white. System fonts only. No images. */
+:root{--accent:#4527A0;--ink:#14101f;--muted:#5a5470;--line:#e4e0f0;--soft:#ECE8F7}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+a{color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:2px}
+a:hover{text-decoration-color:var(--ink)}
+h1{font-size:2.25rem;line-height:1.15;margin:.2em 0 .4em;font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.4rem;margin:1.5em 0 .45em;font-weight:800;letter-spacing:-.01em}
+p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--muted);font-size:.92rem}.src{color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);padding-top:10px;margin-top:22px}
+.site-header{border-bottom:3px solid var(--accent);background:#fff;position:sticky;top:0;z-index:20}
+.header-in{display:flex;align-items:center;gap:20px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.15rem;text-decoration:none}
+.logo-mark{display:inline-flex;background:var(--accent);border-radius:7px;padding:5px}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.main-nav a{text-decoration:none;padding:7px 11px;border-radius:7px;font-weight:600;font-size:.93rem}
+.main-nav a:hover{background:var(--soft)}.main-nav a[aria-current="page"]{background:var(--accent);color:#fff}
+.hero{background:var(--accent);color:#fff;padding:48px 0 42px}
+.hero h1{color:#fff;font-size:2.6rem}.hero .hl{background:#fff;color:var(--accent);padding:0 8px;border-radius:4px}
+.hero .lede{color:#EDE9FA}.hero-kicker{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:#D9D2F2;margin:0}
+.search-box{margin-top:22px;max-width:640px}.search-box label{font-weight:700;display:block;margin-bottom:6px}
+.search-box input{width:100%;padding:13px 14px;border-radius:9px;border:2px solid #fff;font-size:1rem;font-family:inherit}
+#search-results{margin-top:10px}
+#search-results a{display:block;background:#fff;color:var(--ink);border-radius:8px;padding:10px 13px;margin-top:7px;text-decoration:none;font-weight:600}
+#search-results a span{display:block;font-weight:400;font-size:.88rem;color:var(--muted)}
+#search-results .no-hit{background:#fff;color:var(--ink);border-radius:8px;padding:10px 13px;margin-top:7px}
+.franchise-strip{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 8px}
+.franchise-chip{background:var(--accent);color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:9px;font-size:1.05rem}
+.franchise-chip:hover{background:var(--ink)}
+.post-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:14px 0 30px}
+.post-card{display:flex;flex-direction:column;gap:7px;border:2px solid var(--line);border-top:6px solid var(--accent);border-radius:11px;padding:18px;text-decoration:none}
+.post-card:hover{border-color:var(--accent)}
+.post-franchise{font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.post-title{font-size:1.18rem;font-weight:800;line-height:1.3}
+.post-lede{color:var(--muted);font-size:.94rem}.post-meta{font-size:.8rem;color:var(--muted);margin-top:auto}
+.page-head{padding-top:32px}.crumb{color:var(--muted);font-size:.92rem}.crumb a{color:var(--muted)}
+.chip{display:inline-block;background:var(--soft);color:var(--accent);font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:20px;text-decoration:none;margin-right:4px}
+.byline{color:var(--muted);font-size:.9rem;border-bottom:1px solid var(--line);padding-bottom:12px}
+.article{max-width:780px}.article strong{color:var(--ink)}
+.notes li{margin:.35em 0}
+.site-footer{border-top:3px solid var(--accent);margin-top:44px;padding:26px 0 34px;background:#fff}
+.foot-links a{font-weight:600}.foot-note{color:var(--muted);font-size:.88rem}
+@media(max-width:640px){h1{font-size:1.8rem}.hero h1{font-size:2.05rem}.header-in{gap:10px}.main-nav{margin-left:0}}
