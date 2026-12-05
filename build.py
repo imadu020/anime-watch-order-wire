@@ -369,6 +369,7 @@ def header(current=""):
     <nav class="main-nav" aria-label="Main">{links}</nav>
   </div>
 </header>
+<div class="ad-slot leader-slot" data-slot="page-top"></div>
 """
 
 RELATED_SITES = [
@@ -470,14 +471,15 @@ def directory_section():
 
 
 def footer():
-    return related_sites() + f"""
+    return '<div class="ad-slot" data-slot="page-bottom"></div>\n' + related_sites() + f"""
 <footer class="site-footer">
   <div class="wrap foot-in">
     <p><strong>{SITE}</strong> — watch orders, filler lists and legal where-to-watch for long anime franchises, written by the Wire desk with a South-Asian viewer lens. Legal streaming links only: we never link to pirate sites, stream episodes, or use copied artwork.</p>
-    <p class="foot-links"><a href="/">Home</a> · <a href="/category/watch-orders/">Watch Orders</a> · <a href="/category/filler-guides/">Filler Guides</a> · <a href="/category/where-to-watch/">Where to Watch</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a></p>
+    <p class="foot-links"><a href="/">Home</a> · <a href="/category/watch-orders/">Watch Orders</a> · <a href="/category/filler-guides/">Filler Guides</a> · <a href="/category/where-to-watch/">Where to Watch</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/9ac7fe07d6df68d99d05129440437ce7" target="_blank" rel="sponsored noopener">Sponsored</a></p>
     <p class="foot-note">Episode and filler facts checked on {CHECKED} against Anime Filler List and publisher sources. Streaming availability changes by country and month — always confirm in the app for your country. Sister sites: <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a> · <a href="https://dreamlandhd.pages.dev" target="_blank" rel="noopener">Dreamland</a></p>
   </div>
 </footer>
+<script src="/assets/js/ads.js" defer></script>
 </body>
 </html>
 """
@@ -640,6 +642,8 @@ def page_privacy():
   <p>This is a static blog. There are no accounts, no comments, no newsletters and no forms. The search box runs entirely in your browser against a small static index of post titles and summaries — what you type is never sent anywhere or stored.</p>
   <h2>What we do not collect</h2>
   <ul class="notes"><li>No names, email addresses or accounts.</li><li>No watch history — the site does not track which episodes you have seen.</li><li>No data is sold, because no data is held.</li></ul>
+  <h2>Advertising</h2>
+  <p>This site shows ads served by Adsterra; ad partners may use cookies to show and measure ads.</p>
   <h2>External links</h2>
   <p>Links to streaming services and sister sites take you to those services, whose own privacy policies apply from that point.</p>
 </section>
@@ -732,6 +736,11 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .site-footer{border-top:3px solid var(--accent);margin-top:44px;padding:26px 0 34px;background:#fff}
 .foot-links a{font-weight:600}.foot-note{color:var(--muted);font-size:.88rem}
 @media(max-width:640px){h1{font-size:1.8rem}.hero h1{font-size:2.05rem}.header-in{gap:10px}.main-nav{margin-left:0}}
+
+.ad-slot{margin:22px auto;text-align:center}
+.ad-label{display:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#666;text-align:center;margin-bottom:6px}
+.ad-slot.filled .ad-label{display:block}
+@media (max-width:760px){.ad-slot.leader-slot{display:none}}
 """
 
 JS_SEARCH = """(function(){
