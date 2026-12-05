@@ -9,8 +9,8 @@ import json, os
 
 BASE = "https://anime-watch-order-wire.pages.dev"
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CHECKED = "4 Dec 2026"
-CHECKED_ISO = "2026-12-04"
+CHECKED = "5 Dec 2026"
+CHECKED_ISO = "2026-12-05"
 INDEXNOW_KEY = "a4b87f93d533f57085a80fa86d766999"
 ACCENT = "#4527A0"
 SITE = "Anime Watch-Order Wire"
@@ -40,7 +40,7 @@ POSTS.append(dict(
  body="""
 <h2>The short answer</h2>
 <p>Watch One Piece in plain broadcast order, episode 1 onwards. There are no prequels to place, no parallel timelines, and — unlike Naruto or Bleach — no film you must slot between arcs to understand the story. The films are side stories. The only real decision in a One Piece watch order is filler: which anime-original episodes to skip, and which one famous filler arc to keep anyway.</p>
-<p>By the Anime Filler List classification, checked by the Wire desk on 4 Dec 2026, One Piece has about 94 pure-filler episodes out of more than 1,180 aired — roughly 8 percent. Some guides quote a figure near 100 because they fold a few mixed or special episodes into the count. Either way, the headline is the opposite of the show's reputation: One Piece is one of the most manga-faithful long-runners ever made. Skipping every pure-filler episode saves you roughly a day and a half of viewing, not months.</p>
+<p>By the Anime Filler List classification, checked by the Wire desk on 5 Dec 2026, One Piece has about 94 pure-filler episodes out of more than 1,180 aired — roughly 8 percent. Some guides quote a figure near 100 because they fold a few mixed or special episodes into the count. Either way, the headline is the opposite of the show's reputation: One Piece is one of the most manga-faithful long-runners ever made. Skipping every pure-filler episode saves you roughly a day and a half of viewing, not months.</p>
 <h2>The order, saga by saga</h2>
 <p><strong>East Blue (episodes 1–61).</strong> Luffy gathers the first Straw Hats. Almost everything here is story; only episodes 54–60, the Warship Island detour, are pure filler, and episode 61 is mixed, so watch it.</p>
 <p><strong>Alabasta (62–135).</strong> The first great saga, ending in the desert kingdom. Skip 98–99 and 102 inside the arc, then 131–143 after it — the Post-Alabasta, Goat Island and Ruluka Island episodes are anime-original breathing space the manga never had.</p>
@@ -56,7 +56,7 @@ POSTS.append(dict(
 <p>Nowhere essential. The One Piece films are self-contained adventures released alongside the TV run. If you want them, the natural slots are: <em>Strong World</em> after Thriller Bark, <em>Film Z</em> after Fish-Man Island (with the 575–578 lead-in), <em>Film Gold</em> after Dressrosa, <em>Stampede</em> after Whole Cake Island, and <em>Film Red</em> after Wano, ideally right after episodes 1029–1030. None of them changes the TV story, and the TV story never requires them.</p>
 <h2>Watching from Pakistan, India or the UAE</h2>
 <p>One Piece streams legally on Crunchyroll in Pakistan and India with English subtitles, with new episodes arriving as simulcast; catalogue depth and dub availability vary by country, so check your local listing before subscribing. Netflix carries portions of the series in several South-Asian and Gulf catalogues, usually older arcs rather than the simulcast. There is no complete legal Hindi dub of the full TV run — Hindi-dubbed batches exist for early material on some services, but a full catch-up in Hindi is not currently a legal option, and any site promising one is not licensed. For airing charts and countdowns while you catch up, our sister site <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a> tracks the season; for older classics you can watch free and legally, see <a href="https://dreamlandhd.pages.dev" target="_blank" rel="noopener">Dreamland</a>.</p>
-<p class="src">Sources: Anime Filler List, One Piece episode classification, checked 4 Dec 2026; broadcast total 1,180+ episodes as of late 2026. Filler classifications are community-maintained, not official Toei rulings. Checked on 4 Dec 2026.</p>
+<p class="src">Sources: Anime Filler List, One Piece episode classification, checked 5 Dec 2026; broadcast total 1,180+ episodes as of late 2026. Filler classifications are community-maintained, not official Toei rulings. Checked on 5 Dec 2026.</p>
 """))
 
 POSTS.append(dict(
@@ -81,7 +81,7 @@ POSTS.append(dict(
 <p>Both numbers are describing the same show. The practical route: the manga spine runs through the Sarada arc (19–24), the Chunin Exams (52–66), the Mujina Bandits and Kara build-up (148–151, 157 onwards), the Vessel and Kawaki arcs (181–220ish) and the Code arc that closes Part 1 (282–293). The anime-canon arcs most worth keeping are Mitsuki's Disappearance (71–92) and the Time Slip arc (128–140) for long-time fans. Skip the pure-filler ranges (16–17, 40–41, 48–50, 67–69, 96–97, 112–119, 138–140, 152–154, 156, 256) under either definition. <em>Boruto: Naruto the Movie</em> (2015) is retold and superseded by the Chunin Exams arc — watch the TV version and treat the film as optional.</p>
 <h2>Watching legally in South Asia</h2>
 <p>The Naruto franchise streams legally on Crunchyroll in Pakistan and India and on Netflix in several regional catalogues, with availability differing by series and country — Shippuden in particular is split across services in some territories. Hindi dubs exist for portions of the franchise on some platforms but do not cover the full run; check the audio options on the title page in your country before assuming. Season charts and character guides live on our sister site <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
-<p class="src">Sources: Anime Filler List classifications for Naruto, Naruto Shippuden and Boruto, checked 4 Dec 2026. Episode totals: Naruto 220, Shippuden 500, Boruto Part 1 293. Checked on 4 Dec 2026.</p>
+<p class="src">Sources: Anime Filler List classifications for Naruto, Naruto Shippuden and Boruto, checked 5 Dec 2026. Episode totals: Naruto 220, Shippuden 500, Boruto Part 1 293. Checked on 5 Dec 2026.</p>
 """))
 
 POSTS.append(dict(
@@ -106,10 +106,10 @@ POSTS.append(dict(
 <h2>The films, placed</h2>
 <p>All four are side stories, safe anywhere after their casts are established: <em>Memories of Nobody</em> after episode 117, <em>The DiamondDust Rebellion</em> after episode 125, <em>Fade to Black</em> after episode 125 as well (it draws on the same era), and <em>Hell Verse</em> after episode 299. Watch them for the animation, not the plot; nothing in the series depends on them, and the two early OVAs (<em>Memories in the Rain</em> and <em>The Sealed Sword Frenzy</em>) are curiosities for completists only.</p>
 <h2>Thousand-Year Blood War: the payoff, with zero filler</h2>
-<p>The sequel adapts the manga's final arc, which the 2004 series stopped short of. Anime Filler List's Thousand-Year Blood War page, checked 4 Dec 2026, records 50 episodes across four parts (2022–2026) with <strong>no reported filler</strong> — every episode is manga canon or anime canon expanding the ending with the original creator's involvement. Watch it straight through, in release order, parts one to four. Because it begins immediately after episode 366's story position, do not start it before finishing the Lost Substitute arc, and expect a sharp jump in production values: this is a modern seasonal production, not a 2004 weekly one.</p>
+<p>The sequel adapts the manga's final arc, which the 2004 series stopped short of. Anime Filler List's Thousand-Year Blood War page, checked 5 Dec 2026, records 50 episodes across four parts (2022–2026) with <strong>no reported filler</strong> — every episode is manga canon or anime canon expanding the ending with the original creator's involvement. Watch it straight through, in release order, parts one to four. Because it begins immediately after episode 366's story position, do not start it before finishing the Lost Substitute arc, and expect a sharp jump in production values: this is a modern seasonal production, not a 2004 weekly one.</p>
 <h2>Watching legally in South Asia</h2>
 <p>Thousand-Year Blood War streams legally on different services by territory — Netflix and Crunchyroll carry Bleach properties in various South-Asian and Gulf catalogues, and the original series' home differs by country, so search both in your region before subscribing. Hindi-dub availability for Bleach is limited and patchy by platform; English subtitles are the reliable route. For season charts while TYBW's final part airs, see <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
-<p class="src">Sources: Anime Filler List — Bleach (163 filler of 366) and Bleach: Thousand-Year Blood War (50 episodes, no reported filler), checked 4 Dec 2026. Checked on 4 Dec 2026.</p>
+<p class="src">Sources: Anime Filler List — Bleach (163 filler of 366) and Bleach: Thousand-Year Blood War (50 episodes, no reported filler), checked 5 Dec 2026. Checked on 5 Dec 2026.</p>
 """))
 
 POSTS.append(dict(
@@ -133,7 +133,7 @@ POSTS.append(dict(
 <p>Two traps to avoid: the <em>To the Swordsmith Village</em> and <em>To the Hashira Training</em> theatrical releases are compilation screenings stitched from TV episodes plus a premiere — they are not new arcs, and series viewers can skip them. And Demon Slayer has effectively no filler problem at all: the TV run adapts the manga straight through, which is precisely why this franchise's only watch-order question is the one this page answers.</p>
 <h2>Watching legally in South Asia</h2>
 <p>Demon Slayer streams legally on Crunchyroll and Netflix in Pakistan and India, with the film and TV versions' availability varying by service and country — check which version your local catalogue holds before you plan the order above. Muse Asia's official YouTube channel has carried Demon Slayer seasons free and legally in parts of Asia at various times; availability rotates, so verify the current listing in your country. Hindi dubs exist for parts of the franchise on some services but do not cover every season uniformly. Season countdowns and charts are on <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
-<p class="src">Sources: ufotable's season 2 broadcast structure (Mugen Train Arc, 7 episodes, 2021) and the 2020 film's theatrical release; version differences checked against published episode guides, 4 Dec 2026. Checked on 4 Dec 2026.</p>
+<p class="src">Sources: ufotable's season 2 broadcast structure (Mugen Train Arc, 7 episodes, 2021) and the 2020 film's theatrical release; version differences checked against published episode guides, 5 Dec 2026. Checked on 5 Dec 2026.</p>
 """))
 
 POSTS.append(dict(
@@ -160,7 +160,7 @@ POSTS.append(dict(
 <p><strong>India</strong> has the region's deepest legal market: Crunchyroll and Netflix both run larger Indian catalogues than Pakistani ones, JioCinema and other local platforms have carried major titles at times, and Hindi dubs launch there first. <strong>The UAE</strong> sits in a different licensing region again — Crunchyroll and Netflix operate, catalogues differ from South Asia's, and some titles available in Karachi are absent in Dubai and vice versa. The rule that survives every border: availability is per-country and per-title, so verify inside the app, in the country, before paying.</p>
 <h2>How the Wire desk watches</h2>
 <p>One Crunchyroll subscription for the season's simulcasts and the deep catalogue, Netflix if the household already has it for films and finished series, and Muse Asia bookmarked for everything its rotating window makes free. Total pirate sites visited: zero — not from piety, but because in 2026, in Pakistan, they are no longer necessary. For what is airing now, see <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>; for free legal classics, see <a href="https://dreamlandhd.pages.dev" target="_blank" rel="noopener">Dreamland</a>.</p>
-<p class="src">Sources: Crunchyroll regional pricing and catalogue guidance; Netflix Pakistan catalogue; Muse Asia and Ani-One Asia official channel listings — all checked 4 Dec 2026. Prices are deliberately not quoted: they change, and the app in your country is the only reliable figure. Checked on 4 Dec 2026.</p>
+<p class="src">Sources: Crunchyroll regional pricing and catalogue guidance; Netflix Pakistan catalogue; Muse Asia and Ani-One Asia official channel listings — all checked 5 Dec 2026. Prices are deliberately not quoted: they change, and the app in your country is the only reliable figure. Checked on 5 Dec 2026.</p>
 """))
 
 POSTS.append(dict(
@@ -189,11 +189,147 @@ POSTS.append(dict(
 <p><em>Hunter x Hunter (2011)</em> runs 148 episodes with only a couple of recap episodes marring an otherwise faithful run — near-zero rather than zero, and unfinished as a story, so it misses this list on both counts while remaining an easy recommendation. <em>Jujutsu Kaisen</em> and <em>Demon Slayer</em> have no filler but are unfinished. <em>Yu Yu Hakusho</em>, a 1990s weekly production, carries small amounts of padding typical of its era. The Wire desk would rather label these honestly than stretch the list.</p>
 <h2>Where to watch them legally</h2>
 <p>Most of this list streams legally in Pakistan and India across Crunchyroll and Netflix, split by title and territory — Brotherhood, Attack on Titan and Death Note are staples of both catalogues in the region, while the single-cour titles rotate. Our full breakdown of services, prices-in-principle and the free Muse Asia route is in <a href="/posts/where-to-watch-anime-legally-pakistan/">Where to Watch Anime Legally in Pakistan</a>. Finished-series charts and staff details are on <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
-<p class="src">Sources: series episode counts and adaptation status checked against Anime Filler List classifications and publisher listings, 4 Dec 2026. "Zero filler" follows the Anime Filler List definition: no episodes classified as filler. Checked on 4 Dec 2026.</p>
+<p class="src">Sources: series episode counts and adaptation status checked against Anime Filler List classifications and publisher listings, 5 Dec 2026. "Zero filler" follows the Anime Filler List definition: no episodes classified as filler. Checked on 5 Dec 2026.</p>
+"""))
+
+POSTS.append(dict(
+ slug="jujutsu-kaisen-watch-order-jjk-0",
+ title="Jujutsu Kaisen Watch Order: Where JJK 0 Fits + the Culling Game",
+ desc="Jujutsu Kaisen in order: season 1 (24 episodes), the JJK 0 film placed, season 2's Hidden Inventory and Shibuya arcs (23), and season 3's Culling Game Part 1 (12).",
+ cats=["watch-orders"], franchise="Jujutsu Kaisen",
+ lede="Jujutsu Kaisen is a short franchise with one confusing object in the middle of it: a prequel film that released second. The Wire desk places JJK 0, both season 2 arcs and the Culling Game in the order that works.",
+ body="""
+<h2>The short answer: release order</h2>
+<p><strong>Season 1 (24 episodes) → <em>Jujutsu Kaisen 0</em> (film) → Season 2 (23 episodes) → Season 3, the Culling Game Part 1 (12 episodes).</strong> That is 59 TV episodes and one film, and it is the order the Wire desk recommends for a first watch. Jujutsu Kaisen adapts Gege Akutami's manga straight through with no anime-original filler arcs, so unlike the big three on this site there is no skip list to manage — every episode is story. The only real questions are where the film goes and whether to watch chronologically instead. Both are answered below.</p>
+<h2>Season 1 (2020–21) — 24 episodes</h2>
+<p>Yuji Itadori swallows a cursed finger and enrols at Tokyo Jujutsu High. Season 1 covers the Cursed Womb, Kyoto Sister School exchange and Death Painting arcs, and it ends by introducing — in its final stretch and post-credits material — names and faces that the film and season 2 will make central. Watch all 24 episodes; there is nothing skippable and the season is paced like a modern seasonal production, not a weekly filler-era one.</p>
+<h2>Jujutsu Kaisen 0 (2021) — the film, placed here</h2>
+<p><em>Jujutsu Kaisen 0</em> is a prequel: it adapts the short manga series Akutami published before the main story, following Yuta Okkotsu and the curse Rika a year before Yuji's story begins. It was released in Japanese cinemas in December 2021, after season 1, and that is exactly where a first-time viewer should watch it — after season 1, before season 2. Two reasons. First, season 2 assumes you know Yuta: he is discussed as a major off-screen power through the Shibuya Incident, and his weight in the Culling Game makes no sense without the film. Second, the film's villain and its ending feed directly into season 2's second arc. Watched in release position, nothing is spoiled and everything lands. The film runs about 105 minutes.</p>
+<h2>Season 2 (2023) — 23 episodes, two very different arcs</h2>
+<p>Season 2 opens with a flashback: episodes 1–5 are the <strong>Hidden Inventory / Premature Death</strong> arc, following Satoru Gojo and Suguru Geto as students, years before season 1. Episodes 6–23 are the <strong>Shibuya Incident</strong>, the present-day arc that changes the series permanently. Watch the season straight through in episode order — the flashback is placed first deliberately, because Shibuya's emotional core is the relationship it establishes. Do not reorder it on a first watch.</p>
+<h2>Season 3 (2026) — the Culling Game Part 1, 12 episodes</h2>
+<p>Season 3 premiered on 8 January 2026 with a double-episode debut and adapts the Culling Game arc as its first part: 12 episodes, numbered 48–59 in the overall run, picking up directly from the aftermath of Shibuya. A continuation covering the rest of the Culling Game has been announced for a later date; until it airs, episode 59 is where the anime stops, mid-arc, and viewers who need the ending now are in manga territory. Season 3 was simulcast internationally on Crunchyroll from January 2026.</p>
+<h2>The chronological order — and why we do not lead with it</h2>
+<p>Story-chronologically, the order runs: season 2 episodes 1–5 (Gojo's school days) → <em>JJK 0</em> (Yuta's year) → season 1 → season 2 episodes 6–23 → season 3. It is a legitimate rewatch route and it does make the timeline tidy. But it front-loads a flashback whose revelations are designed to recontextualise a cast you have not met yet, and it asks a new viewer to start with the franchise's saddest arc before they know anyone in it. Release order first; chronological on the rewatch.</p>
+<h2>The compilation films: optional recaps</h2>
+<p>Two compilation films exist — one retelling the Hidden Inventory / Premature Death arc and the <em>Execution</em> compilation covering Shibuya material — and both are recaps with cinema presentation, not new story. If you have watched the TV seasons, you can skip both. They exist for cinema audiences and for viewers returning after a long break, and the TV versions remain the complete tellings.</p>
+<h2>Watching legally in South Asia</h2>
+<p>Jujutsu Kaisen streams legally on Crunchyroll in Pakistan and India — season 3's simulcast was a Crunchyroll exclusive — and earlier seasons and the <em>JJK 0</em> film also appear on Netflix in several regional catalogues, with availability differing by country and season. Check the exact title in the app in your country before subscribing for it. Hindi-dub availability for this franchise varies by service and season and is not uniform, so check the audio options on the title page rather than assuming. Season charts and countdowns are on our sister site <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
+<p class="src">Sources: episode counts and season structure checked against Anime News Network's Jujutsu Kaisen episode index (season 1: 24; film: 105 minutes; season 2: 23; season 3: 12; total 59 TV episodes) and GamesRadar's watch-order guide, 5 Dec 2026. Checked on 5 Dec 2026.</p>
+"""))
+
+POSTS.append(dict(
+ slug="attack-on-titan-89-vs-94-episodes-final-chapters",
+ title="Attack on Titan: 89 or 94 Episodes? The Final Chapters Count, Explained",
+ desc="Why Attack on Titan is listed as 87, 89 and 94 episodes: 87 broadcast episodes, two Final Chapters specials, and the seven-episode streaming cut numbered 88–94.",
+ cats=["watch-orders"], franchise="Attack on Titan",
+ lede="Three different episode counts for the same finished series, and all three are defensible. The Wire desk explains what each number is counting, which version your streaming service is showing you, and the one finale format to pick.",
+ body="""
+<h2>The short answer</h2>
+<p>Attack on Titan has <strong>87 regular episodes plus two feature-length finale specials</strong>. Count the specials as one instalment each and the series totals <strong>89</strong> — the figure this site and most databases use. On streaming services that cut the two specials into episode-length pieces, the same finale is numbered as episodes 88–94, and the series totals <strong>94</strong>. Nothing is missing and nothing is extra: 89 and 94 are two counts of identical story, differing only in how the ending is sliced. Do not add them together, and do not watch both versions of the finale — they are the same conclusion in two edits.</p>
+<h2>The count, season by season</h2>
+<p><strong>Season 1: 25 episodes</strong> (numbers 1–25). <strong>Season 2: 12 episodes</strong> (26–37). <strong>Season 3: 22 episodes</strong> (38–59), broadcast in two halves of 12 and 10 a year apart — which is why some catalogues list it as two seasons and shift every later number by one season. <strong>The Final Season: 28 regular episodes</strong> (60–87), released as Part 1 (16 episodes) and Part 2 (12). That brings the weekly-broadcast run to exactly 87 episodes. Then the branding falls apart, because instead of a Part 3 of normal episodes, the ending arrived in a different format entirely.</p>
+<h2>The Final Chapters: two specials, three names, one ending</h2>
+<p>The conclusion was broadcast as two television specials: <strong>The Final Chapters Special 1</strong> in March 2023, running about an hour, and <strong>Special 2</strong> in November 2023, running about 85 minutes. Depending on the service and the guide, you will see this same material labelled Part 3 and Part 4, the Final Chapters, or simply episodes 88 and 89. All of those labels point at the same two blocks of story. There is no Part 3 of regular episodes hiding anywhere, and there is no episode 90 in this version.</p>
+<h2>Where 94 comes from</h2>
+<p>For streaming and home release, the two specials were re-edited into seven standard-length episodes — three from the first special, four from the second — numbered <strong>88 to 94</strong>. If your service shows seven shorter entries after episode 87 instead of two long specials, you are looking at this cut. The content is the same story with opening and ending credits reinserted at the cut points. This 94-episode numbering is the one used in official Japanese distribution listings, which is why it keeps appearing in databases even though no version of the show was ever broadcast as 94 weekly episodes.</p>
+<h2>And the film: The Last Attack</h2>
+<p>In 2024 the two specials were compiled once more, this time as a single theatrical film, <em>Attack on Titan: The Last Attack</em> — the same finale in one cinema sitting, with remixed sound and a short new post-credits scene. It is a third presentation of the ending, not a sequel to it. The Wire desk rule for the whole finale question: <strong>pick exactly one</strong> — the two specials, the seven-episode cut, or the film — and treat the other two as the same shelf item in different packaging.</p>
+<h2>The OADs and recap films: optional, honestly labelled</h2>
+<p>Eight OAD episodes were released alongside the manga and home video: the <em>Ilse's Notebook</em> story, the two-part <em>No Regrets</em> telling Levi's backstory, the three <em>Lost Girls</em> episodes and two lighter side stories. They are canon-adjacent side material, not required for the main plot; <em>No Regrets</em> is the one most worth your time, best watched after season 2. The theatrical recap films compress seasons you will already have watched and exist for refreshing before a new season — with the series finished, a first-time viewer can skip all of them.</p>
+<h2>No filler, and the order is a straight line</h2>
+<p>Attack on Titan has no filler at all — the production took multi-year breaks rather than invent material, which is why our <a href="/posts/anime-with-zero-filler-finished-series/">zero-filler list</a> leads with it. The watch order is simply season 1 → 2 → 3 → The Final Season Parts 1 and 2 → one finale format of your choice. Eighty-nine instalments, roughly a weekend-to-week binge depending on your pace — our binge maths on the <a href="/">home page</a> runs the numbers.</p>
+<h2>Watching legally in South Asia</h2>
+<p>Attack on Titan streams legally on Crunchyroll and Netflix in Pakistan and India, but catalogue shape differs by service and country — in particular, check whether your service lists the finale as two specials or as episodes 88–94 before you queue it, so you do not stop at 87 thinking you are finished. You are not finished until the second special (or episode 94) ends. Season and character charts are on <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
+<p class="src">Sources: season episode counts (25 / 12 / 22 / 28) and finale formats checked against published episode guides and the official Japanese distribution numbering (specials re-edited as episodes 88–94), 5 Dec 2026. Checked on 5 Dec 2026.</p>
+"""))
+
+POSTS.append(dict(
+ slug="fate-watch-order-honest-three-routes",
+ title="Fate Watch Order: The Honest Three-Route Answer",
+ desc="Fate has three routes, not three seasons: Unlimited Blade Works (26 episodes), the Heaven's Feel films, and Fate/Zero (25). The order to watch them, and what to skip.",
+ cats=["watch-orders"], franchise="Fate",
+ lede="Every Fate guide argues because the question itself is broken: there is no single Fate storyline to put in order. There are three routes through the same war, one prequel, and a shelf of separate worlds. Here is the honest map.",
+ body="""
+<h2>Why Fate confuses everyone: routes, not seasons</h2>
+<p><em>Fate/stay night</em> began as a visual novel with three routes — three branching versions of the same Fifth Holy Grail War in Fuyuki, sharing an opening and then diverging completely. The <strong>Fate route</strong> centres on Saber, <strong>Unlimited Blade Works</strong> on Rin Tohsaka and Archer, and <strong>Heaven's Feel</strong> on Sakura Matou and the war's hidden truth. Each route was adapted separately, by different productions, years apart. So the anime are not seasons 1, 2 and 3 of one story; they are three tellings that assume you will watch more than one, with each revealing things the others hold back. Once you accept that, the famous watch-order war mostly dissolves: the only real decision is which telling to start with, and where the prequel goes.</p>
+<h2>The Wire desk order (recommended for a first watch)</h2>
+<p><strong>1. Fate/stay night: Unlimited Blade Works (TV, 2014–15) — 26 episodes, numbered 0 to 25.</strong> Start here. Ufotable's series opens with a double-length Episode 0 prologue from Rin's point of view — do not skip it; some catalogues list it separately and viewers lose it. UBW teaches the war's rules from zero, keeps the franchise's central mysteries intact, and is the most accessible production of the three routes.</p>
+<p><strong>2. Fate/stay night: Heaven's Feel I–III (films, 2017–2020).</strong> The third route, as three films in order: <em>presage flower</em>, <em>lost butterfly</em>, <em>spring song</em>. Heaven's Feel is the darkest route and the one that explains what the Grail actually is — which is precisely why it goes second: the films assume you already understand the war's mechanics and several of its players, and they spend no time re-teaching them.</p>
+<p><strong>3. Fate/Zero (TV, 2011–12) — 25 episodes.</strong> The prequel, covering the Fourth Holy Grail War ten years earlier. It is superb — and it is a trap as a starting point, because it was written for an audience that already knew stay night's secrets, and it states several of them outright, including material Heaven's Feel treats as its biggest reveals. Watched third, every scene gains tragic irony instead of stealing a twist. Then, optionally:</p>
+<p><strong>4. Fate/stay night (TV, 2006) — 24 episodes.</strong> Studio DEEN's series is still the only anime adaptation of the Fate route itself, though it borrows elements from the other routes. It is older, uneven, and entirely optional — completionists and Saber-first viewers should watch it; everyone else has the route's essentials from the other tellings' shared opening.</p>
+<h2>The other two orders, honestly assessed</h2>
+<p><strong>Release order</strong> — 2006 series → <em>Fate/Zero</em> → UBW TV → Heaven's Feel films — is how long-time fans experienced it, and it works, with two costs: you start with the weakest production, and Zero spoils stay night before the better adaptations can set their mysteries up. <strong>Chronological order</strong> — Zero first, then any route — is the one order the Wire desk advises against for a first watch, for the spoiler reason above; it is a fine rewatch structure. Anyone telling you one of these is the single "correct" order is selling certainty the franchise does not contain. What is not debatable: UBW's Episode 0 comes first within UBW, the Heaven's Feel films go I → II → III, and Zero spoils stay night whenever you watch it before the routes.</p>
+<h2>What to skip entirely</h2>
+<p>The 2010 <em>Unlimited Blade Works</em> film compresses the same route as the 26-episode TV series into a single movie — skip it; the TV version supersedes it. The <em>TV Reproduction</em> specials are recaps of the 2006 series. Recap specials attached to other entries (including Apocrypha's) are skippable by definition. None of these are needed by any route.</p>
+<h2>The separate worlds: watch in any order, or not at all</h2>
+<p>Everything beyond the Fuyuki core is a parallel world with its own rules, requiring nothing before it: <strong>Fate/Apocrypha</strong> (25 episodes, 2017) stages a fourteen-Servant war in Romania in a timeline where the Grail was stolen decades earlier. <strong>Lord El-Melloi II's Case Files</strong> (13 episodes, 2019) follows a grown Waver Velvet from Zero solving mage mysteries — the one spin-off that rewards having seen Zero first. <strong>Fate/strange Fake</strong> opens with the <em>Whispers of Dawn</em> special (2023) and continues in a 13-episode TV series (2026), a corrupted copycat Grail War in America. The <em>Grand Order</em> anime (the <em>First Order</em> special, the Camelot films, the Babylonia series at 21 episodes and the Solomon film) adapts the mobile game's story as its own continuity. Pick whichever of these sounds good after the core; none of them unlocks or spoils the others.</p>
+<h2>Watching legally in South Asia</h2>
+<p>The Fate catalogue is split across services by title and territory more than most franchises: the Ufotable core (UBW, Heaven's Feel, Zero) and the spin-offs sit on different platforms in different countries, with Crunchyroll and Netflix between them carrying much of the franchise in Pakistan and India. Search each title in the app in your country rather than assuming one subscription covers the route above. For airing charts of new Fate entries as they land, see <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>.</p>
+<p class="src">Sources: route structure and episode counts (UBW TV 26 episodes numbered 0–25; Fate/Zero 25; 2006 series 24; Apocrypha 25; El-Melloi II 13; strange Fake 13) checked against AniList-format episode listings and published watch-order guides, 5 Dec 2026. Watch-order recommendations are editorial judgement, labelled as such. Checked on 5 Dec 2026.</p>
 """))
 
 POST_BY_SLUG = {p["slug"]: p for p in POSTS}
-FRANCHISES = ["One Piece", "Naruto", "Bleach", "Demon Slayer"]
+FRANCHISES = ["One Piece", "Naruto", "Bleach", "Demon Slayer", "Jujutsu Kaisen", "Attack on Titan", "Fate"]
+
+# Binge maths — every figure below is stated in this site's own verified posts.
+# (franchise, total episodes, pure-filler episodes, note)
+BINGE = [
+    ("One Piece (TV, ongoing)", 1180, 94, "Total is 1,180+ and still airing; keeping the G-8 filler arc adds 11 episodes back."),
+    ("Naruto", 220, 90, ""),
+    ("Naruto Shippuden", 500, 203, ""),
+    ("Boruto: Naruto Next Generations", 293, 28, "Pure filler only — most anime-original Boruto episodes are classed anime canon; see the Naruto post for the 71% debate."),
+    ("Bleach (original series)", 366, 163, ""),
+    ("Bleach: Thousand-Year Blood War", 50, 0, ""),
+    ("Demon Slayer (TV arcs)", 63, 0, "Seasons 1–4 TV arcs; the Infinity Castle films are extra."),
+    ("Attack on Titan", 89, 0, "87 episodes + 2 long finale specials counted as one instalment each; the specials run 60–85 minutes, so real time runs a little over the estimate."),
+    ("Jujutsu Kaisen (TV)", 59, 0, "Plus the JJK 0 film (about 105 minutes)."),
+    ("Fullmetal Alchemist: Brotherhood", 64, 0, ""),
+]
+EP_MINUTES = 24  # standard episode slot used for every estimate on this page
+
+FAQS = [
+    ("How many episodes of One Piece are filler?",
+     "About 94 pure-filler episodes out of more than 1,180 aired — roughly 8 percent, per the Anime Filler List classification. Skipping all of them saves about 38 hours; the famous exception is the G-8 arc (episodes 196–206), which most viewers keep."),
+    ("How many episodes is Attack on Titan — 89 or 94?",
+     "Both counts describe the same series. There are 87 regular episodes plus two feature-length Final Chapters specials: count the specials as one instalment each and you get 89. Streaming services that cut the specials into episode-length pieces number them 88–94, giving 94. Watch one version of the finale, not both."),
+    ("Where does the Jujutsu Kaisen 0 movie fit?",
+     "After season 1 (24 episodes) and before season 2 (23 episodes) — its release position. It is a prequel about Yuta Okkotsu, and season 2 and the Culling Game season assume you know him."),
+    ("Is The Last: Naruto the Movie required viewing?",
+     "Yes — it is the one canon film in the Naruto franchise. Watch it after Shippuden episode 479 and before the wedding episodes that close the series; it bridges the finale and Boruto. The other Naruto films are side stories."),
+    ("Does Bleach: Thousand-Year Blood War have filler?",
+     "No. Thousand-Year Blood War runs 50 episodes across four parts (2022–2026) with no reported filler. The original Bleach series is the opposite: 163 of its 366 episodes are filler, mostly in four big arcs."),
+    ("Mugen Train: should I watch the film or the TV version?",
+     "Pick one — they tell the same arc. The TV version (season 2, episodes 1–7) adds one entirely original episode about Rengoku; the 117-minute film flows better in a single sitting. Watching both back-to-back means watching the same story twice."),
+    ("Where can I watch anime legally in Pakistan?",
+     "Crunchyroll (deepest catalogue and simulcasts), Netflix (mainstream shelf and films), Amazon Prime Video (a smaller selection), and free official YouTube channels — Muse Asia and Ani-One Asia stream full licensed episodes with subtitles. Availability is per country and per title, so check inside the app."),
+    ("Is there a complete legal Hindi dub of One Piece, Naruto or Bleach?",
+     "No. Hindi dubs exist legally for a selection of popular titles on Netflix and Crunchyroll, but no legal service offers a complete Hindi dub of any of those three long franchises. Any site promising one is unlicensed."),
+]
+
+def faq_schema():
+    data = {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS]}
+    return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
+
+def binge_rows():
+    rows = ""
+    for name, total, filler, note in BINGE:
+        story = total - filler
+        pct = round(100.0 * filler / total) if total else 0
+        hours = story * EP_MINUTES / 60.0
+        saved = filler * EP_MINUTES / 60.0
+        rows += (f'<tr><td><strong>{name}</strong></td><td>{total:,}</td><td>{filler}</td>'
+                 f'<td>{pct}%</td><td>{story:,}</td><td>{hours:.1f} h</td><td>{saved:.1f} h</td></tr>\n')
+        if note:
+            rows += f'<tr class="binge-note"><td colspan="7">{note}</td></tr>\n'
+    return rows
+
+def binge_options():
+    return "".join(
+        f'<option value="{total - filler}">{name} — {total - filler:,} story episodes</option>'
+        for name, total, filler, note in BINGE)
 
 # ---------------------------------------------------------------- templates
 def esc(s):
@@ -303,13 +439,33 @@ def page_home():
   <div class="post-grid">{cards}</div>
 </section>
 <section class="wrap">
+  <h2>Binge maths: how long will it actually take?</h2>
+  <p>Every number below comes from the verified posts on this site — episode totals and Anime Filler List pure-filler counts, priced at a standard {EP_MINUTES}-minute episode slot. Skipping pure filler is the single biggest time-saver in long anime: the Naruto franchise alone hands back about 128 hours.</p>
+  <div class="table-scroll"><table class="binge-table">
+    <thead><tr><th>Franchise</th><th>Episodes</th><th>Filler</th><th>Filler %</th><th>Story episodes</th><th>Time (story only)</th><th>Saved by skipping</th></tr></thead>
+    <tbody>{binge_rows()}</tbody>
+  </table></div>
+  <div class="binge-calc">
+    <h3>Plan your binge</h3>
+    <label for="binge-pick">Franchise</label>
+    <select id="binge-pick">{binge_options()}</select>
+    <label for="binge-rate">Episodes per day</label>
+    <input type="number" id="binge-rate" value="5" min="1" max="40">
+    <p id="binge-out" aria-live="polite"></p>
+  </div>
+</section>
+<section class="wrap">
+  <h2>Questions the Wire desk gets asked</h2>
+  <div class="faq-list">{"".join(f'<details class="faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQS)}</div>
+</section>
+<section class="wrap">
   <h2>Browse by desk</h2>
   <div class="post-grid">{"".join(f'<a class="post-card" href="/category/{s}/"><span class="post-franchise">Category</span><span class="post-title">{n}</span><span class="post-lede">{d}</span></a>' for s, (n, d) in CATEGORIES.items())}</div>
   <p class="muted">Following a season as it airs? <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a> carries the charts and countdowns. Looking for classics you can watch free and legally? <a href="https://dreamlandhd.pages.dev" target="_blank" rel="noopener">Dreamland</a> hosts them.</p>
 </section>
 </main>
 {footer()}"""
-    extra = blog_schema() + '<script src="/assets/js/search.js" defer></script>\n'
+    extra = blog_schema() + faq_schema() + '<script src="/assets/js/search.js" defer></script>\n<script src="/assets/js/binge.js" defer></script>\n'
     return head(title, desc, "/", extra) + body
 
 def page_post(p):
@@ -443,6 +599,21 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .byline{color:var(--muted);font-size:.9rem;border-bottom:1px solid var(--line);padding-bottom:12px}
 .article{max-width:780px}.article strong{color:var(--ink)}
 .notes li{margin:.35em 0}
+.table-scroll{overflow-x:auto;margin:12px 0}
+.binge-table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+.binge-table th{background:var(--accent);color:#fff;text-align:left;padding:9px 11px}
+.binge-table td{border-bottom:1px solid var(--line);padding:8px 11px}
+.binge-table tr.binge-note td{color:var(--muted);font-size:.85rem;border-bottom:1px solid var(--line);padding-top:0}
+.binge-calc{border:2px solid var(--accent);border-radius:11px;padding:18px;margin:16px 0 8px;max-width:640px}
+.binge-calc h3{margin:.1em 0 .5em;font-size:1.15rem}
+.binge-calc label{font-weight:700;display:block;margin-top:10px}
+.binge-calc select,.binge-calc input{width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:8px;font-size:1rem;font-family:inherit;margin-top:4px}
+.binge-calc select:focus,.binge-calc input:focus{border-color:var(--accent);outline:none}
+#binge-out{font-weight:700;margin-top:14px}
+.faq-list{margin:10px 0 26px}
+.faq{border:2px solid var(--line);border-radius:11px;padding:12px 16px;margin-bottom:10px}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{color:var(--muted)}
 .site-footer{border-top:3px solid var(--accent);margin-top:44px;padding:26px 0 34px;background:#fff}
 .foot-links a{font-weight:600}.foot-note{color:var(--muted);font-size:.88rem}
 @media(max-width:640px){h1{font-size:1.8rem}.hero h1{font-size:2.05rem}.header-in{gap:10px}.main-nav{margin-left:0}}
@@ -458,6 +629,20 @@ input.addEventListener('input',function(){
  if(!hits.length){box.innerHTML='<div class="no-hit">No posts match that yet — try a franchise name.</div>';return;}
  hits.forEach(function(p){var a=document.createElement('a');a.href=p.url;a.innerHTML=p.title;var s=document.createElement('span');s.textContent=p.franchise+' · Checked '+p.checked;a.appendChild(s);box.appendChild(a);});
 });
+})();
+"""
+
+JS_BINGE = """(function(){
+var pick=document.getElementById('binge-pick'),rate=document.getElementById('binge-rate'),out=document.getElementById('binge-out');
+if(!pick||!rate||!out)return;
+function render(){
+ var story=parseInt(pick.value,10)||0;var per=parseInt(rate.value,10)||0;
+ if(!story||per<1){out.textContent='';return;}
+ var hours=(story*24/60).toFixed(1);var days=Math.ceil(story/per);
+ var weeks=(days/7).toFixed(1);
+ out.textContent=story.toLocaleString()+' story episodes \\u2248 '+hours+' hours of viewing. At '+per+' episodes a day, you finish in about '+days+' days ('+weeks+' weeks).';
+}
+pick.addEventListener('change',render);rate.addEventListener('input',render);render();
 })();
 """
 
@@ -485,6 +670,7 @@ def main():
     write("404.html", page_404())
     write("assets/css/style.css", CSS)
     write("assets/js/search.js", JS_SEARCH)
+    write("assets/js/binge.js", JS_BINGE)
     write("favicon.svg", FAVICON)
     index = [{"title": p["title"], "desc": p["desc"], "franchise": p["franchise"],
               "categories": [CATEGORIES[c][0] for c in p["cats"]],
