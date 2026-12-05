@@ -369,8 +369,24 @@ def header(current=""):
 </header>
 """
 
+RELATED_SITES = [
+    ("AniMint", "https://animint.pages.dev", "Anime charts, seasons, watch orders and recommendations"),
+    ("Dreamland", "https://dreamlandhd.pages.dev", "Free legal movies and anime to watch and read about"),
+    ("Dreamland Audio", "https://dreamland-audio.pages.dev", "Free public-domain audiobooks with chapter players"),
+]
+
+def related_sites():
+    cards = "".join(
+        f'<a class="related-card" href="{u}"><span class="related-name">{n}</span>'
+        f'<span class="related-desc">{d}</span></a>' for n, u, d in RELATED_SITES)
+    return f"""<section class="related-sites wrap">
+  <h2>Related sites</h2>
+  <div class="related-grid">{cards}</div>
+</section>
+"""
+
 def footer():
-    return f"""
+    return related_sites() + f"""
 <footer class="site-footer">
   <div class="wrap foot-in">
     <p><strong>{SITE}</strong> — watch orders, filler lists and legal where-to-watch for long anime franchises, written by the Wire desk with a South-Asian viewer lens. Legal streaming links only: we never link to pirate sites, stream episodes, or use copied artwork.</p>
@@ -614,6 +630,12 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .faq{border:2px solid var(--line);border-radius:11px;padding:12px 16px;margin-bottom:10px}
 .faq summary{font-weight:800;cursor:pointer}
 .faq p{color:var(--muted)}
+.related-sites{margin-top:44px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0 4px}
+.related-card{display:flex;flex-direction:column;gap:5px;border:2px solid var(--line);border-top:6px solid var(--accent);border-radius:11px;padding:15px 17px;text-decoration:none;background:#fff}
+.related-card:hover{border-color:var(--accent)}
+.related-name{font-weight:800;font-size:1.05rem;color:var(--accent)}
+.related-desc{color:#333;font-size:.92rem}
 .site-footer{border-top:3px solid var(--accent);margin-top:44px;padding:26px 0 34px;background:#fff}
 .foot-links a{font-weight:600}.foot-note{color:var(--muted);font-size:.88rem}
 @media(max-width:640px){h1{font-size:1.8rem}.hero h1{font-size:2.05rem}.header-in{gap:10px}.main-nav{margin-left:0}}
