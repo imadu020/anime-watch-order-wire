@@ -502,6 +502,13 @@ def blog_schema():
             "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/"}}
     return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
 
+def website_schema():
+    data = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE,
+            "description": "Watch orders, filler lists and legal where-to-watch for long anime franchises, with a South-Asian viewer lens.",
+            "url": BASE + "/", "inLanguage": "en",
+            "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/"}}
+    return f'<script type="application/ld+json">{json.dumps(data)}</script>\n'
+
 def article_schema(p, path):
     data = {"@context": "https://schema.org", "@type": "Article",
             "headline": p["title"], "description": p["desc"], "url": BASE + path,
@@ -579,13 +586,15 @@ def page_home():
 </main>
 {directory_section()}
 {footer()}"""
-    extra = blog_schema() + faq_schema() + '<script src="/assets/js/search.js" defer></script>\n<script src="/assets/js/binge.js" defer></script>\n'
+    extra = blog_schema() + website_schema() + faq_schema() + '<script src="/assets/js/search.js" defer></script>\n<script src="/assets/js/binge.js" defer></script>\n'
     return head(title, desc, "/", extra) + body
 
 def page_post(p):
     path = f'/posts/{p["slug"]}/'
     related = "".join(post_card(o) for o in POSTS if o["slug"] != p["slug"] and set(o["cats"]) & set(p["cats"]))[:4000]
     others = [o for o in POSTS if o["slug"] != p["slug"] and set(o["cats"]) & set(p["cats"])][:3]
+    if not others:
+        others = [o for o in POSTS if o["slug"] != p["slug"]][:3]
     related = "".join(post_card(o) for o in others)
     body = f"""{header("")}
 <main>
