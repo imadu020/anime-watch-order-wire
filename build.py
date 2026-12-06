@@ -335,7 +335,9 @@ def binge_options():
 def esc(s):
     return s.replace("&", "&amp;").replace('"', "&quot;")
 
-def head(title, desc, path, extra=""):
+def head(title, desc, path, extra="", noindex=False):
+    robots = "noindex, follow" if noindex else "index, follow"
+    canon = "" if noindex else f'<link rel="canonical" href="{BASE}{path}">'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -343,7 +345,7 @@ def head(title, desc, path, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="{robots}">
 <meta name="google-site-verification" content="4cG-Xgdo_r61ClE7yeh8MrbAPYSqcxFUXi9z2Y-alfo">
 <meta name="msvalidate.01" content="1E87C6B7FD19545AFC1FB12AB9DDC39A">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VVH6C7BLEX"></script>
@@ -353,13 +355,14 @@ function gtag(){{dataLayer.push(arguments);}}
 gtag('js', new Date());
 gtag('config', 'G-VVH6C7BLEX');
 </script>
-<link rel="canonical" href="{BASE}{path}">
+{canon}
 <meta property="og:site_name" content="{SITE}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{BASE}{path}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{ACCENT}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/assets/css/style.css">
@@ -670,7 +673,7 @@ def page_404():
 </section>
 </main>
 {footer()}"""
-    return head(title, desc, "/404.html") + body
+    return head(title, desc, "/404.html", noindex=True) + body
 
 CSS = """/* Anime Watch-Order Wire — hard deep violet-indigo #4527A0 on pure white. System fonts only. No images. */
 :root{--accent:#4527A0;--ink:#14101f;--muted:#5a5470;--line:#e4e0f0;--soft:#ECE8F7}
