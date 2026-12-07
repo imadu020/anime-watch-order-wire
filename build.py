@@ -27,7 +27,7 @@ CATEGORIES = {
 
 NAV = [("/", "Home"), ("/category/watch-orders/", "Watch Orders"),
        ("/category/filler-guides/", "Filler Guides"), ("/category/where-to-watch/", "Where to Watch"),
-       ("/about/", "About")]
+       ("/saved/", "Saved"), ("/about/", "About")]
 
 POSTS = []
 
@@ -491,6 +491,7 @@ def footer():
   </div>
 </footer>
 <script src="/assets/js/ads.js" defer></script>
+<script src="/assets/js/saved.js" defer></script>
 </body>
 </html>
 """
@@ -521,18 +522,44 @@ def article_schema(p, path):
 def cat_chips(p):
     return " ".join(f'<a class="chip" href="/category/{c}/">{CATEGORIES[c][0]}</a>' for c in p["cats"])
 
+def save_button(p, extra_class=""):
+    cat = CATEGORIES[p["cats"][0]][0]
+    return (f'<button type="button" class="save-btn{extra_class}" data-save '
+            f'data-slug="{p["slug"]}" data-title="{esc(p["title"])}" '
+            f'data-url="/posts/{p["slug"]}/" data-category="{esc(cat)}" '
+            f'aria-pressed="false">Save</button>')
+
 def post_card(p):
-    return (f'<a class="post-card" href="/posts/{p["slug"]}/">'
+    return (f'<div class="post-card">'
+            f'<a class="post-card-main" href="/posts/{p["slug"]}/">'
             f'<span class="post-franchise">{p["franchise"]}</span>'
             f'<span class="post-title">{p["title"]}</span>'
             f'<span class="post-lede">{p["lede"]}</span>'
-            f'<span class="post-meta">Checked {CHECKED} · The Wire desk</span></a>')
+            f'<span class="post-meta">Checked {CHECKED} · The Wire desk</span></a>'
+            f'{save_button(p)}</div>')
+
+IN_CONTENT_AD = '<div class="ad-slot in-content-slot" data-slot="in-content"></div>'
+
+def cards_with_ad(posts):
+    """Post cards joined, with the in-content ad slot after the first 3 cards."""
+    cards = [post_card(p) for p in posts]
+    if len(cards) > 3:
+        cards.insert(3, IN_CONTENT_AD)
+    return "".join(cards)
+
+def inject_in_content(body):
+    """Insert the in-content ad slot after roughly the 2nd content block
+    (i.e. just before the 3rd <h2> section); fall back to before the sources line."""
+    parts = body.split("<h2")
+    if len(parts) > 3:
+        return "<h2".join(parts[:3]) + IN_CONTENT_AD + "<h2" + "<h2".join(parts[3:])
+    return body.replace('<p class="src">', IN_CONTENT_AD + '<p class="src">', 1)
 
 # ---------------------------------------------------------------- pages
 def page_home():
     title = "Anime Watch-Order Wire — Watch Orders, Filler Lists & Legal Where to Watch"
     desc = "The correct watch order for One Piece, Naruto, Bleach and Demon Slayer, honest filler skip lists, and legal streaming in Pakistan, India and the UAE."
-    cards = "".join(post_card(p) for p in POSTS)
+    cards = cards_with_ad(POSTS)
     strip = "".join(
         f'<a class="franchise-chip" href="/posts/{next(p["slug"] for p in POSTS if p["franchise"] == f)}/">{f}</a>'
         for f in FRANCHISES)
@@ -541,8 +568,10 @@ def page_home():
 <section class="hero">
   <div class="wrap">
     <p class="hero-kicker">The Wire desk · Checked {CHECKED}</p>
-    <h1>Long anime, <span class="hl">in the right order.</span></h1>
+    <h1>Start any long anime tonight — <span class="hl">in the right order, filler skipped.</span></h1>
     <p class="lede">Watch orders, filler lists and legal where-to-watch for the franchises that run to hundreds of episodes — written for viewers in Pakistan, India and the UAE, with Hindi-dub status stated honestly and legal streaming links only.</p>
+    <p class="hero-free">{len(POSTS)} watch-order guides · free to read · no sign-up</p>
+    <p class="hero-note">The Wire covers the franchises it has published guides for, not every anime.</p>
     <div class="search-box">
       <label for="site-search">Search the Wire</label>
       <input type="search" id="site-search" placeholder="Try: One Piece filler, Mugen Train, Pakistan…" autocomplete="off">
@@ -603,7 +632,8 @@ def page_post(p):
   <h1>{p["title"]}</h1>
   <p class="lede">{p["lede"]}</p>
   <p class="byline">By the Wire desk · Checked on {CHECKED} · Franchise: {p["franchise"]}</p>
-  {p["body"].strip()}
+  {save_button(p, " save-btn-article")}
+  {inject_in_content(p["body"].strip())}
 </article>
 <section class="wrap">
   <h2>More from the Wire desk</h2>
@@ -617,7 +647,7 @@ def page_category(slug):
     name, desc = CATEGORIES[slug]
     path = f"/category/{slug}/"
     posts = [p for p in POSTS if slug in p["cats"]]
-    cards = "".join(post_card(p) for p in posts)
+    cards = cards_with_ad(posts)
     title = f"{name} — {SITE}"
     body = f"""{header(path)}
 <main>
@@ -632,6 +662,24 @@ def page_category(slug):
 </main>
 {footer()}"""
     return head(title, desc, path, blog_schema()) + body
+
+def page_saved():
+    title = f"Saved Articles — {SITE}"
+    desc = "Articles you saved on this device, kept in your browser only — no account, nothing sent anywhere."
+    body = f"""{header("/saved/")}
+<main>
+<section class="wrap page-head">
+  <p class="crumb"><a href="/">Home</a> / Saved</p>
+  <h1>Saved articles</h1>
+  <p class="lede">Your saved guides live only in this browser, on this device — no account and nothing is sent anywhere. Tap Save on any post to add it here.</p>
+</section>
+<section class="wrap">
+  <div id="saved-list" class="post-grid" aria-live="polite"></div>
+  <noscript><p class="muted">Saved articles need JavaScript, because they are stored in your browser.</p></noscript>
+</section>
+</main>
+{footer()}"""
+    return head(title, desc, "/saved/", blog_schema()) + body
 
 def page_about():
     title = f"About — {SITE}"
@@ -659,7 +707,7 @@ def page_privacy():
 <section class="wrap page-head"><h1>Privacy</h1></section>
 <section class="wrap">
   <h2>The short version</h2>
-  <p>This is a static blog. There are no accounts, no comments, no newsletters and no forms. The search box runs entirely in your browser against a small static index of post titles and summaries — what you type is never sent anywhere or stored.</p>
+  <p>This is a static blog. There are no accounts, no comments, no newsletters and no forms. The search box runs entirely in your browser against a small static index of post titles and summaries — what you type is never sent anywhere or stored. Articles you save with the Save button are stored only in your own browser (localStorage) on your device, so the Saved page can list them; they are never sent to us or anyone else, and clearing your browser data removes them.</p>
   <h2>What we do not collect</h2>
   <ul class="notes"><li>No names, email addresses or accounts.</li><li>No watch history — the site does not track which episodes you have seen.</li><li>No data is sold, because no data is held.</li></ul>
   <h2>Advertising</h2>
@@ -757,6 +805,16 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .foot-links a{font-weight:600}.foot-note{color:var(--muted);font-size:.88rem}
 @media(max-width:640px){h1{font-size:1.8rem}.hero h1{font-size:2.05rem}.header-in{gap:10px}.main-nav{margin-left:0}}
 
+.hero-free{font-weight:800;font-size:1.05rem;color:#fff;margin-top:16px}
+.hero-note{color:#D9D2F2;font-size:.92rem;margin-top:2px}
+.post-card-main{display:flex;flex-direction:column;gap:7px;text-decoration:none;flex:1}
+.save-btn{align-self:flex-start;margin-top:12px;background:#fff;color:var(--accent);border:2px solid var(--accent);border-radius:8px;padding:7px 16px;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
+.save-btn:hover{background:var(--soft)}
+.save-btn.is-saved{background:var(--accent);color:#fff}
+.save-btn-article{margin:4px 0 10px}
+.saved-empty{grid-column:1/-1;border:2px dashed var(--line);border-radius:11px;padding:22px;color:var(--muted);font-size:1rem}
+.post-grid .ad-slot.in-content-slot{grid-column:1/-1;margin:6px auto}
+.article .ad-slot.in-content-slot{margin:26px auto}
 .ad-slot{margin:22px auto;text-align:center}
 .ad-label{display:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#666;text-align:center;margin-bottom:6px}
 .ad-slot.filled .ad-label{display:block}
@@ -790,6 +848,55 @@ pick.addEventListener('change',render);rate.addEventListener('input',render);ren
 })();
 """
 
+JS_SAVED = """(function(){
+var KEY='awow-saved-v1';
+function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v:[];}catch(e){return[];}}
+function store(list){try{localStorage.setItem(KEY,JSON.stringify(list));}catch(e){}}
+function isSaved(list,slug){return list.some(function(x){return x.slug===slug;});}
+function paint(btn,list){
+ var on=isSaved(list,btn.getAttribute('data-slug'));
+ btn.classList.toggle('is-saved',on);
+ btn.setAttribute('aria-pressed',on?'true':'false');
+ btn.textContent=on?'Saved \\u2713':'Save';
+}
+function paintAll(){var list=load();document.querySelectorAll('[data-save]').forEach(function(b){paint(b,list);});}
+function toggle(btn){
+ var slug=btn.getAttribute('data-slug');var list=load();
+ if(isSaved(list,slug)){list=list.filter(function(x){return x.slug!==slug;});}
+ else{list.push({slug:slug,title:btn.getAttribute('data-title')||slug,url:btn.getAttribute('data-url')||('/posts/'+slug+'/'),category:btn.getAttribute('data-category')||''});}
+ store(list);paintAll();renderSaved();
+}
+function renderSaved(){
+ var box=document.getElementById('saved-list');if(!box)return;
+ var list=load();box.innerHTML='';
+ if(!list.length){
+  var p=document.createElement('p');p.className='saved-empty';
+  p.textContent="You haven't saved anything yet \\u2014 tap Save on any post";
+  box.appendChild(p);return;
+ }
+ list.forEach(function(item){
+  var card=document.createElement('div');card.className='post-card';
+  var a=document.createElement('a');a.className='post-card-main';a.href=item.url;
+  var cat=document.createElement('span');cat.className='post-franchise';cat.textContent=item.category||'Guide';
+  var t=document.createElement('span');t.className='post-title';t.textContent=item.title;
+  a.appendChild(cat);a.appendChild(t);card.appendChild(a);
+  var btn=document.createElement('button');btn.type='button';btn.className='save-btn is-saved';
+  btn.setAttribute('data-save','');btn.setAttribute('data-slug',item.slug);
+  btn.setAttribute('data-title',item.title);btn.setAttribute('data-url',item.url);
+  btn.setAttribute('data-category',item.category||'');btn.setAttribute('aria-pressed','true');
+  btn.textContent='Saved \\u2713';card.appendChild(btn);
+  box.appendChild(card);
+ });
+}
+document.addEventListener('click',function(e){
+ var btn=e.target.closest?e.target.closest('[data-save]'):null;
+ if(btn){e.preventDefault();toggle(btn);}
+});
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){paintAll();renderSaved();});}
+else{paintAll();renderSaved();}
+})();
+"""
+
 FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#4527A0"/><path d="M14 12 L26 52 L32 30 L38 52 L50 12" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>\n'
 
 # ---------------------------------------------------------------- main
@@ -809,12 +916,14 @@ def main():
         emit(f'posts/{p["slug"]}/index.html', page_post(p), f'/posts/{p["slug"]}/')
     for slug in CATEGORIES:
         emit(f"category/{slug}/index.html", page_category(slug), f"/category/{slug}/")
+    emit("saved/index.html", page_saved(), "/saved/")
     emit("about/index.html", page_about(), "/about/")
     emit("privacy/index.html", page_privacy(), "/privacy/")
     write("404.html", page_404())
     write("assets/css/style.css", CSS)
     write("assets/js/search.js", JS_SEARCH)
     write("assets/js/binge.js", JS_BINGE)
+    write("assets/js/saved.js", JS_SAVED)
     write("favicon.svg", FAVICON)
     index = [{"title": p["title"], "desc": p["desc"], "franchise": p["franchise"],
               "categories": [CATEGORIES[c][0] for c in p["cats"]],
