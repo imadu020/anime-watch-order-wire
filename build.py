@@ -16,8 +16,9 @@ ACCENT = "#4527A0"
 SITE = "Anime Watch-Order Wire"
 
 LOGO = ('<svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true">'
-        '<path d="M14 12 L26 52 L32 30 L38 52 L50 12" stroke="#fff" stroke-width="7" '
-        'fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+        '<path d="M16 20 L16 44 L33 32 Z" fill="#fff"/>'
+        '<rect x="39" y="21" width="12" height="7" rx="3.5" fill="#fff"/>'
+        '<rect x="39" y="36" width="12" height="7" rx="3.5" fill="#fff"/></svg>')
 
 CATEGORIES = {
     "watch-orders": ("Watch Orders", "The correct sequence for long franchises — series, seasons, films and specials placed in story order."),
@@ -364,7 +365,13 @@ gtag('config', 'G-VVH6C7BLEX');
 <meta property="og:image" content="{BASE}/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{ACCENT}">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -950,7 +957,14 @@ else{paintAll();renderSaved();}
 })();
 """
 
-FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#4527A0"/><path d="M14 12 L26 52 L32 30 L38 52 L50 12" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>\n'
+FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#4527A0"/><path d="M16 20 L16 44 L33 32 Z" fill="#fff"/><rect x="39" y="21" width="12" height="7" rx="3.5" fill="#fff"/><rect x="39" y="36" width="12" height="7" rx="3.5" fill="#fff"/></svg>\n'
+
+MANIFEST = json.dumps({
+    "name": SITE, "short_name": "Watch-Order Wire", "start_url": "/",
+    "display": "standalone", "background_color": "#ffffff", "theme_color": ACCENT,
+    "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+              {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
+    indent=1) + "\n"
 
 # ---------------------------------------------------------------- main
 def write(path, content):
@@ -978,6 +992,8 @@ def main():
     write("assets/js/binge.js", JS_BINGE)
     write("assets/js/saved.js", JS_SAVED)
     write("favicon.svg", FAVICON)
+    write("logo.svg", FAVICON)
+    write("manifest.webmanifest", MANIFEST)
     index = [{"title": p["title"], "desc": p["desc"], "franchise": p["franchise"],
               "categories": [CATEGORIES[c][0] for c in p["cats"]],
               "url": f'/posts/{p["slug"]}/', "checked": CHECKED} for p in POSTS]
