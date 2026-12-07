@@ -85,3 +85,39 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .ad-label{display:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#666;text-align:center;margin-bottom:6px}
 .ad-slot.filled .ad-label{display:block}
 @media (max-width:760px){.ad-slot.leader-slot{display:none}}
+
+/* === Design Elevation (kit) — #4527A0 as field; identity hex unchanged === */
+:root{--brand:#4527A0;--brand-deep:#22104F;--brand-ink:#311B72;--tint-1:color-mix(in srgb,var(--brand) 7%,#fff);--tint-2:color-mix(in srgb,var(--brand) 14%,#fff);--line-c:color-mix(in srgb,var(--brand) 18%,#fff);--sh-1:0 1px 2px rgba(34,16,79,.06),0 10px 30px -12px rgba(34,16,79,.18);--sh-2:0 2px 4px rgba(34,16,79,.08),0 24px 48px -16px rgba(34,16,79,.28);--r-s:10px;--r-m:14px;--r-l:20px;--r-pill:999px}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16.5px}
+.wrap{max-width:1180px;padding:0 24px}
+h1{font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-.025em;line-height:1.08}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem);letter-spacing:-.02em;line-height:1.15}
+.lede{font-size:1.2rem;line-height:1.55}
+.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--brand-ink);margin:0 0 10px}
+.eyebrow.on-deep{color:#D9D2F2}
+section.wrap{padding-top:clamp(40px,6vw,64px)}
+.band-tint{background:var(--tint-1);padding:clamp(56px,9vw,88px) 0;margin-top:clamp(40px,6vw,64px)}
+.band-tint .wrap{padding-top:0}
+.hero{background:linear-gradient(168deg,#311B72,var(--brand-deep) 62%,#150830);padding:clamp(56px,8vw,88px) 0 clamp(48px,6vw,64px)}
+.hero h1{font-size:clamp(2.5rem,5.2vw,3.9rem);line-height:1.05}
+.hero-kicker{font-size:12px;letter-spacing:.14em;color:#D9D2F2}
+.hero .search-box input{border:none;box-shadow:var(--sh-2)}
+.franchise-chip{border-radius:var(--r-pill);box-shadow:var(--sh-1);transition:all .18s}
+.franchise-chip:hover{transform:translateY(-1px)}
+.post-card{border:1px solid var(--line-c);border-top:none;border-radius:var(--r-m);padding:24px;background:#fff;box-shadow:var(--sh-1)}
+.post-card:hover{border-color:var(--brand);box-shadow:var(--sh-2)}
+.related-card{border:1px solid var(--line-c);border-top:none;border-radius:var(--r-m);padding:20px;box-shadow:var(--sh-1)}
+.related-card:hover{border-color:var(--brand);box-shadow:var(--sh-2)}
+.faq{border:1px solid var(--line-c);border-radius:var(--r-m);box-shadow:var(--sh-1)}
+.binge-calc{border:1px solid var(--line-c);border-radius:var(--r-l);box-shadow:var(--sh-1);padding:24px}
+.save-btn{border-radius:var(--r-pill);padding:8px 16px;transition:all .18s}
+.save-btn:hover{transform:translateY(-1px)}
+.page-head{padding-top:0}
+.page-head-band{background:var(--tint-1);padding:clamp(36px,5vw,52px) 0 8px}
+.closing-band{background:linear-gradient(168deg,#311B72,var(--brand-deep) 65%,#150830);color:#fff;padding:clamp(56px,9vw,88px) 0;margin-top:56px}
+.closing-band h2{color:#fff;margin:.1em 0 .35em}
+.closing-band p{color:#E7E2F7;max-width:760px}
+.closing-band .fine{color:#D9D2F2;font-size:.9rem}
+.closing-cta{display:inline-block;background:#fff;color:var(--brand-deep);font-weight:700;text-decoration:none;padding:13px 26px;border-radius:var(--r-pill);box-shadow:var(--sh-1);margin-top:10px}
+.closing-cta:hover{transform:translateY(-1px)}
+.site-footer{border-top:none;margin-top:0}

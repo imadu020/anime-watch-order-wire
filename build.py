@@ -365,6 +365,9 @@ gtag('config', 'G-VVH6C7BLEX');
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{ACCENT}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 {extra}</head>
 """
@@ -481,8 +484,17 @@ def directory_section():
 """
 
 
+CLOSING_BAND = """<section class="closing-band"><div class="wrap">
+  <p class="eyebrow on-deep">Anime Watch-Order Wire</p>
+  <h2>Start any long anime tonight \u2014 in the right order, filler skipped.</h2>
+  <p>Watch orders, filler lists and legal where-to-watch for the franchises that run to hundreds of episodes, written for viewers in Pakistan, India and the UAE, with Hindi-dub status stated honestly and legal streaming links only.</p>
+  <a class="closing-cta" href="/category/watch-orders/">Browse the watch orders</a>
+  <p class="fine">The Wire covers the franchises it has published guides for, not every anime. Streaming availability changes by country and month \u2014 always confirm in the app for your country.</p>
+</div></section>
+"""
+
 def footer():
-    return '<div class="ad-slot" data-slot="page-bottom"></div>\n' + related_sites() + f"""
+    return '<div class="ad-slot" data-slot="page-bottom"></div>\n' + related_sites() + CLOSING_BAND + f"""
 <footer class="site-footer">
   <div class="wrap foot-in">
     <p><strong>{SITE}</strong> — watch orders, filler lists and legal where-to-watch for long anime franchises, written by the Wire desk with a South-Asian viewer lens. Legal streaming links only: we never link to pirate sites, stream episodes, or use copied artwork.</p>
@@ -580,14 +592,17 @@ def page_home():
   </div>
 </section>
 <section class="wrap">
+  <p class="eyebrow">Franchises</p>
   <h2>Franchise index</h2>
   <div class="franchise-strip">{strip}</div>
 </section>
 <section class="wrap">
+  <p class="eyebrow">Latest guides</p>
   <h2>Latest from the Wire desk</h2>
   <div class="post-grid">{cards}</div>
 </section>
-<section class="wrap">
+<section class="band-tint"><div class="wrap">
+  <p class="eyebrow">Binge maths</p>
   <h2>Binge maths: how long will it actually take?</h2>
   <p>Every number below comes from the verified posts on this site — episode totals and Anime Filler List pure-filler counts, priced at a standard {EP_MINUTES}-minute episode slot. Skipping pure filler is the single biggest time-saver in long anime: the Naruto franchise alone hands back about 128 hours.</p>
   <div class="table-scroll"><table class="binge-table">
@@ -602,12 +617,14 @@ def page_home():
     <input type="number" id="binge-rate" value="5" min="1" max="40">
     <p id="binge-out" aria-live="polite"></p>
   </div>
-</section>
+</div></section>
 <section class="wrap">
+  <p class="eyebrow">Common questions</p>
   <h2>Questions the Wire desk gets asked</h2>
   <div class="faq-list">{"".join(f'<details class="faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in FAQS)}</div>
 </section>
 <section class="wrap">
+  <p class="eyebrow">Categories</p>
   <h2>Browse by desk</h2>
   <div class="post-grid">{"".join(f'<a class="post-card" href="/category/{s}/"><span class="post-franchise">Category</span><span class="post-title">{n}</span><span class="post-lede">{d}</span></a>' for s, (n, d) in CATEGORIES.items())}</div>
   <p class="muted">Following a season as it airs? <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a> carries the charts and countdowns. Looking for classics you can watch free and legally? <a href="https://dreamlandhd.pages.dev" target="_blank" rel="noopener">Dreamland</a> hosts them.</p>
@@ -819,6 +836,42 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .ad-label{display:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#666;text-align:center;margin-bottom:6px}
 .ad-slot.filled .ad-label{display:block}
 @media (max-width:760px){.ad-slot.leader-slot{display:none}}
+
+/* === Design Elevation (kit) — #4527A0 as field; identity hex unchanged === */
+:root{--brand:#4527A0;--brand-deep:#22104F;--brand-ink:#311B72;--tint-1:color-mix(in srgb,var(--brand) 7%,#fff);--tint-2:color-mix(in srgb,var(--brand) 14%,#fff);--line-c:color-mix(in srgb,var(--brand) 18%,#fff);--sh-1:0 1px 2px rgba(34,16,79,.06),0 10px 30px -12px rgba(34,16,79,.18);--sh-2:0 2px 4px rgba(34,16,79,.08),0 24px 48px -16px rgba(34,16,79,.28);--r-s:10px;--r-m:14px;--r-l:20px;--r-pill:999px}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16.5px}
+.wrap{max-width:1180px;padding:0 24px}
+h1{font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-.025em;line-height:1.08}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem);letter-spacing:-.02em;line-height:1.15}
+.lede{font-size:1.2rem;line-height:1.55}
+.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--brand-ink);margin:0 0 10px}
+.eyebrow.on-deep{color:#D9D2F2}
+section.wrap{padding-top:clamp(40px,6vw,64px)}
+.band-tint{background:var(--tint-1);padding:clamp(56px,9vw,88px) 0;margin-top:clamp(40px,6vw,64px)}
+.band-tint .wrap{padding-top:0}
+.hero{background:linear-gradient(168deg,#311B72,var(--brand-deep) 62%,#150830);padding:clamp(56px,8vw,88px) 0 clamp(48px,6vw,64px)}
+.hero h1{font-size:clamp(2.5rem,5.2vw,3.9rem);line-height:1.05}
+.hero-kicker{font-size:12px;letter-spacing:.14em;color:#D9D2F2}
+.hero .search-box input{border:none;box-shadow:var(--sh-2)}
+.franchise-chip{border-radius:var(--r-pill);box-shadow:var(--sh-1);transition:all .18s}
+.franchise-chip:hover{transform:translateY(-1px)}
+.post-card{border:1px solid var(--line-c);border-top:none;border-radius:var(--r-m);padding:24px;background:#fff;box-shadow:var(--sh-1)}
+.post-card:hover{border-color:var(--brand);box-shadow:var(--sh-2)}
+.related-card{border:1px solid var(--line-c);border-top:none;border-radius:var(--r-m);padding:20px;box-shadow:var(--sh-1)}
+.related-card:hover{border-color:var(--brand);box-shadow:var(--sh-2)}
+.faq{border:1px solid var(--line-c);border-radius:var(--r-m);box-shadow:var(--sh-1)}
+.binge-calc{border:1px solid var(--line-c);border-radius:var(--r-l);box-shadow:var(--sh-1);padding:24px}
+.save-btn{border-radius:var(--r-pill);padding:8px 16px;transition:all .18s}
+.save-btn:hover{transform:translateY(-1px)}
+.page-head{padding-top:0}
+.page-head-band{background:var(--tint-1);padding:clamp(36px,5vw,52px) 0 8px}
+.closing-band{background:linear-gradient(168deg,#311B72,var(--brand-deep) 65%,#150830);color:#fff;padding:clamp(56px,9vw,88px) 0;margin-top:56px}
+.closing-band h2{color:#fff;margin:.1em 0 .35em}
+.closing-band p{color:#E7E2F7;max-width:760px}
+.closing-band .fine{color:#D9D2F2;font-size:.9rem}
+.closing-cta{display:inline-block;background:#fff;color:var(--brand-deep);font-weight:700;text-decoration:none;padding:13px 26px;border-radius:var(--r-pill);box-shadow:var(--sh-1);margin-top:10px}
+.closing-cta:hover{transform:translateY(-1px)}
+.site-footer{border-top:none;margin-top:0}
 """
 
 JS_SEARCH = """(function(){
