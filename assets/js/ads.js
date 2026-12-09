@@ -1,11 +1,12 @@
 /* Anime Watch-Order Wire — ad loader. Adsterra wired 5 Dec 2026 (site 6255176).
    page-top = 728x90 banner · page-bottom = 300x250 banner + Native banner
-   (below content). Empty slots remove themselves — nothing shows. */
+   (below content). Empty slots remove themselves — nothing shows.
+   Per-placement invoke keys wired 9 Dec 2026 (Adsterra harvest): Native 32674956 · Smartlink 32674957 · 300x250 32674958 · 728x90 32674959. */
 window.ADS_CONFIG = {
   slots: {
-    "page-top": "<script>atOptions={'key':'16bdb8daeeef56620a3334e3f544f022','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/16bdb8daeeef56620a3334e3f544f022/invoke.js\"></script>",
-    "page-bottom": "<script>atOptions={'key':'16bdb8daeeef56620a3334e3f544f022','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/16bdb8daeeef56620a3334e3f544f022/invoke.js\"></script><script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/16bdb8daeeef56620a3334e3f544f022/invoke.js\"></script><div id=\"container-16bdb8daeeef56620a3334e3f544f022\"></div>",
-    "in-content": "<script>atOptions={'key':'16bdb8daeeef56620a3334e3f544f022','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/16bdb8daeeef56620a3334e3f544f022/invoke.js\"></script>"
+    "page-top": "<script>atOptions={'key':'0d3f94ca0a1a8c740060414dd063be25','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/0d3f94ca0a1a8c740060414dd063be25/invoke.js\"></script>",
+    "page-bottom": "<script>atOptions={'key':'252fbe85c1e3916060b5746b939489b1','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/252fbe85c1e3916060b5746b939489b1/invoke.js\"></script><script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/16bdb8daeeef56620a3334e3f544f022/invoke.js\"></script><div id=\"container-16bdb8daeeef56620a3334e3f544f022\"></div>",
+    "in-content": "<script>atOptions={'key':'252fbe85c1e3916060b5746b939489b1','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/252fbe85c1e3916060b5746b939489b1/invoke.js\"></script>"
   }
 };
 (function () {
