@@ -27,7 +27,7 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .franchise-strip{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 8px}
 .franchise-chip{background:var(--accent);color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:9px;font-size:1.05rem}
 .franchise-chip:hover{background:var(--ink)}
-.post-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:14px 0 30px}
+.post-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:16px;margin:14px 0 30px}
 .post-card{display:flex;flex-direction:column;gap:7px;border:2px solid var(--line);border-top:6px solid var(--accent);border-radius:11px;padding:18px;text-decoration:none}
 .post-card:hover{border-color:var(--accent)}
 .post-franchise{font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
@@ -38,7 +38,7 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .byline{color:var(--muted);font-size:.9rem;border-bottom:1px solid var(--line);padding-bottom:12px}
 .article{max-width:780px}.article strong{color:var(--ink)}
 .notes li{margin:.35em 0}
-.table-scroll{overflow-x:auto;margin:12px 0}
+.table-scroll{overflow-x:auto;max-width:100%;margin:12px 0}
 .binge-table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
 .binge-table th{background:var(--accent);color:#fff;text-align:left;padding:9px 11px}
 .binge-table td{border-bottom:1px solid var(--line);padding:8px 11px}
@@ -54,14 +54,14 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .faq summary{font-weight:800;cursor:pointer}
 .faq p{color:var(--muted)}
 .related-sites{margin-top:44px}
-.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0 4px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:14px;margin:14px 0 4px}
 .related-card{display:flex;flex-direction:column;gap:5px;border:2px solid var(--line);border-top:6px solid var(--accent);border-radius:11px;padding:15px 17px;text-decoration:none;background:#fff}
 .related-card:hover{border-color:var(--accent)}
 .related-name{font-weight:800;font-size:1.05rem;color:var(--accent)}
 .related-desc{color:#333;font-size:.92rem}
 .fleet-directory{margin-top:44px}
 .dir-intro{color:var(--muted,#555);font-size:.92rem}
-.dir-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 24px}
+.dir-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:4px 24px}
 .dir-group h3{font-size:.95rem;color:var(--accent);margin:14px 0 4px}
 .dir-list{list-style:none;margin:0;padding:0}
 .dir-list li{font-size:.9rem;margin:.32em 0;color:var(--muted,#555)}
@@ -85,6 +85,8 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 .ad-label{display:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#666;text-align:center;margin-bottom:6px}
 .ad-slot.filled .ad-label{display:block}
 @media (max-width:760px){.ad-slot.leader-slot{display:none}}
+/* Mobile overflow guard (11 Dec): third-party ad content (native widget) can inject wider than the viewport (416px at 390) — contain it inside the slot with inner scroll; ad code/keys untouched, desktop unchanged. */
+@media (max-width:760px){.ad-slot{max-width:100%;overflow-x:auto;overflow-y:hidden}.ad-slot iframe,.ad-slot img{max-width:100%}}
 
 /* === Design Elevation (kit) — #4527A0 as field; identity hex unchanged === */
 :root{--brand:#4527A0;--brand-deep:#22104F;--brand-ink:#311B72;--tint-1:color-mix(in srgb,var(--brand) 7%,#fff);--tint-2:color-mix(in srgb,var(--brand) 14%,#fff);--line-c:color-mix(in srgb,var(--brand) 18%,#fff);--sh-1:0 1px 2px rgba(34,16,79,.06),0 10px 30px -12px rgba(34,16,79,.18);--sh-2:0 2px 4px rgba(34,16,79,.08),0 24px 48px -16px rgba(34,16,79,.28);--r-s:10px;--r-m:14px;--r-l:20px;--r-pill:999px}
