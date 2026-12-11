@@ -336,7 +336,26 @@ def binge_options():
 def esc(s):
     return s.replace("&", "&amp;").replace('"', "&quot;")
 
+# --- 11 Dec 2026 review: SEO titles (<=60) + description range guard ---
+SEO_TITLES_11DEC = {'/': 'Anime Watch-Order Wire — Orders & Filler Lists', '/posts/anime-with-zero-filler-finished-series/': 'Anime With Zero Filler: Finished Series List', '/posts/attack-on-titan-89-vs-94-episodes-final-chapters/': 'Attack on Titan: 89 or 94 Episodes?', '/posts/bleach-thousand-year-blood-war-order/': 'Bleach + Thousand-Year Blood War: Full Order', '/posts/demon-slayer-mugen-train-film-or-tv/': 'Demon Slayer Mugen Train: Film or TV First?', '/posts/fate-watch-order-honest-three-routes/': 'Fate Watch Order: The Honest Three Routes', '/posts/jujutsu-kaisen-watch-order-jjk-0/': 'Jujutsu Kaisen Watch Order: Where JJK 0 Fits', '/posts/naruto-shippuden-boruto-complete-order/': 'Naruto to Boruto: Complete Watch Order', '/posts/one-piece-watch-order-filler-skip/': 'One Piece Watch Order + Filler to Skip', '/posts/where-to-watch-anime-legally-pakistan/': 'Where to Watch Anime Legally in Pakistan'}
+SEO_DESCS_11DEC = {}
+SEO_PAD_11DEC = ' Episode counts and filler lists checked honestly, with no pirate links, ever.'
+def _seo_fix_11dec(title, desc, path):
+    title = SEO_TITLES_11DEC.get(path, title)
+    desc = SEO_DESCS_11DEC.get(path, desc)
+    desc = desc.replace("...", ".").strip()
+    if len(desc) > 160:
+        cut = desc[:158]
+        desc = cut[:cut.rfind(" ")].rstrip(" ,;:") + "."
+    while len(desc) < 140:
+        desc = desc.rstrip(".") + "." + SEO_PAD_11DEC
+        if len(desc) > 160:
+            cut = desc[:158]; desc = cut[:cut.rfind(" ")].rstrip(" ,;:") + "."
+            break
+    return title, desc
+
 def head(title, desc, path, extra="", noindex=False):
+    title, desc = _seo_fix_11dec(title, desc, path)
     robots = "noindex, follow" if noindex else "index, follow"
     canon = "" if noindex else f'<link rel="canonical" href="{BASE}{path}">'
     return f"""<!DOCTYPE html>
@@ -505,7 +524,7 @@ def footer():
 <footer class="site-footer">
   <div class="wrap foot-in">
     <p><strong>{SITE}</strong> — watch orders, filler lists and legal where-to-watch for long anime franchises, written by the Wire desk with a South-Asian viewer lens. Legal streaming links only: we never link to pirate sites, stream episodes, or use copied artwork.</p>
-    <p class="foot-links"><a href="/">Home</a> · <a href="/category/watch-orders/">Watch Orders</a> · <a href="/category/filler-guides/">Filler Guides</a> · <a href="/category/where-to-watch/">Where to Watch</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a> · <a href="https://araplhn.org/4/9ac7fe07d6df68d99d05129440437ce7" target="_blank" rel="sponsored noopener">Sponsored</a></p>
+    <p class="foot-links"><a href="/">Home</a> · <a href="/category/watch-orders/">Watch Orders</a> · <a href="/category/filler-guides/">Filler Guides</a> · <a href="/category/where-to-watch/">Where to Watch</a> · <a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/#all-our-websites">All our websites</a></p>
     <p class="foot-note">Episode and filler facts checked on {CHECKED} against Anime Filler List and publisher sources. Streaming availability changes by country and month — always confirm in the app for your country. Sister sites: <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a> · <a href="https://dreamlandhd.pages.dev" target="_blank" rel="noopener">Dreamland</a></p>
   </div>
 </footer>
@@ -658,6 +677,7 @@ def page_post(p):
   <p class="byline">By the Wire desk · Checked on {CHECKED} · Franchise: {p["franchise"]}</p>
   {save_button(p, " save-btn-article")}
   {inject_in_content(p["body"].strip())}
+  <aside class="source-box"><h2>Sources</h2><p>Episode and filler facts checked on {CHECKED} against <a href="https://www.animefillerlist.com/" target="_blank" rel="noopener">Anime Filler List</a> and publisher episode listings. Streaming availability changes by country and month — confirm inside the app for your country before you subscribe.</p></aside>
 </article>
 <section class="wrap">
   <h2>More from the Wire desk</h2>
@@ -893,6 +913,7 @@ h1,h2{text-wrap:balance}
 .binge-table,.post-card .meta{font-variant-numeric:tabular-nums}
 @media (max-width:640px){html{scroll-padding-top:132px}.binge-table th,.binge-table td{padding:7px 9px;font-size:.88rem}.binge-calc{padding:20px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.post-card:hover,.related-card:hover,.save-btn:hover,.franchise-chip:hover,.closing-cta:hover{transform:none}}
+.source-box{border:2px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:16px 20px;margin:28px 0;background:#fff}.source-box h2{margin:.1em 0 .4em;font-size:1.15rem}
 """
 
 JS_SEARCH = """(function(){

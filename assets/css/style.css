@@ -135,3 +135,4 @@ h1,h2{text-wrap:balance}
 .binge-table,.post-card .meta{font-variant-numeric:tabular-nums}
 @media (max-width:640px){html{scroll-padding-top:132px}.binge-table th,.binge-table td{padding:7px 9px;font-size:.88rem}.binge-calc{padding:20px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.post-card:hover,.related-card:hover,.save-btn:hover,.franchise-chip:hover,.closing-cta:hover{transform:none}}
+.source-box{border:2px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:16px 20px;margin:28px 0;background:#fff}.source-box h2{margin:.1em 0 .4em;font-size:1.15rem}
