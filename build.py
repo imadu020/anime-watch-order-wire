@@ -270,8 +270,134 @@ POSTS.append(dict(
 <p class="src">Sources: route structure and episode counts (UBW TV 26 episodes numbered 0–25; Fate/Zero 25; 2006 series 24; Apocrypha 25; El-Melloi II 13; strange Fake 13) checked against AniList-format episode listings and published watch-order guides, 5 Dec 2026. Watch-order recommendations are editorial judgement, labelled as such. Checked on 5 Dec 2026.</p>
 """))
 
+
+POSTS.append(dict(
+ slug="release-order-vs-chronological-order",
+ title="Release Order vs Chronological Order — Which to Watch First",
+ desc="First watch: release order, almost always. Why prequels spoil, when chronological order wins, where movies fit, and which filler to skip, with per-series guides.",
+ cats=["watch-orders"], franchise="Watch-Order Basics", checked="12 Dec 2026", checked_iso="2026-12-12",
+ lede="Release order or chronological order? For a first watch the answer is release order almost every time — here is why, and the rare cases where chronological wins.",
+ body="""
+<p><strong>Answer in 10 seconds:</strong> for a first watch, choose <strong>release order</strong> almost every time. It is the order the creators intended, it protects every reveal and plot twist, and prequels assume you already know the characters. Chronological order is a rewatch pleasure — it rearranges the story into timeline order once spoilers no longer matter. The exceptions are few, and this guide names them.</p>
+<h2>Why does release order protect you?</h2>
+<p>A prequel is written for an audience that already knows how things end. Its drama comes from dramatic irony — watching a character walk toward a fate you have seen. Watch it first and two things break: the prequel spoils the original's reveals, and its own emotional beats land flat because you have no attachment yet. Animation quality also jumps around in chronological order, which quietly ruins older episodes you would have loved in sequence.</p>
+<h2>When is chronological order actually better?</h2>
+<p>Three cases. <strong>Rewatches:</strong> timeline order reveals connections you missed. <strong>Series designed as puzzles</strong> where the studio itself recommends a non-release route — rare, and our per-series guides say so when it applies. <strong>Recaps and side stories</strong> that slot cleanly between seasons without spoiling anything; those are placement questions, not order questions, and each guide here marks exactly where movies fit.</p>
+<h2>What order should I watch Fate in?</h2>
+<p>Fate is the classic trap: three routes, a prequel series, and strong opinions everywhere. The short answer is start with one complete route and do not interleave. Our <a href="/posts/fate-watch-order-honest-three-routes/">Fate watch order guide</a> gives the honest three routes for beginners, completionists and the impatient.</p>
+<h2>Where do the movies fit in a watch order?</h2>
+<p>It depends whether the film is canon, a recap, or an alternate retelling — and the answer differs per series. <a href="/posts/demon-slayer-mugen-train-film-or-tv/">Demon Slayer: Mugen Train film or TV</a> and <a href="/posts/jujutsu-kaisen-watch-order-jjk-0/">Jujutsu Kaisen and JJK 0</a> show both patterns: a film that is simply the next chapter, and a prequel film best watched after season one despite coming first in the timeline.</p>
+<h2>Which filler episodes can I skip?</h2>
+<p>Filler is a separate question from order: episodes that do not advance the source story. Skipping is safe in most long series and our guides list the ranges — start with <a href="/posts/one-piece-watch-order-filler-skip/">One Piece filler skip</a>, <a href="/posts/naruto-shippuden-boruto-complete-order/">Naruto, Shippuden and Boruto complete order</a> and <a href="/posts/bleach-thousand-year-blood-war-order/">Bleach into Thousand-Year Blood War</a>. If you want none of it, <a href="/posts/anime-with-zero-filler-finished-series/">finished series with zero filler</a> is the list.</p>
+<h2>Where can I watch legally?</h2>
+<p>Official sources vary by country; <a href="/posts/where-to-watch-anime-legally-pakistan/">where to watch anime legally in Pakistan</a> covers the free official options for our home audience, and the same principles — licensed services and official YouTube channels — apply everywhere.</p>
+<p>✓ Free &nbsp;·&nbsp; ✓ No sign-up &nbsp;·&nbsp; ✓ Spoiler-safe routes</p>
+<p><a href="/category/watch-orders/">All watch orders</a> · <a href="/category/filler-guides/">Filler guides</a> · <a href="/">Anime Watch-Order Wire home</a></p>
+"""))
+
+POSTS.append(dict(
+ slug="monogatari-watch-order-beginner-route",
+ title="Monogatari Watch Order: The Beginner Route That Works",
+ desc="Monogatari in order for beginners: Bakemonogatari (all 15 episodes), the Kizumonogatari films, then release order — plus why chronological order spoils a first watch.",
+ cats=["watch-orders"], franchise="Monogatari", checked="15 Dec 2026", checked_iso="2026-12-15",
+ lede="Monogatari looks like a word salad of one-word titles released out of story order. The beginner route is simple: Bakemonogatari first, the Kizumonogatari films second, then everything else in release order.",
+ body="""
+<h2>Answer in 10 seconds</h2>
+<p><strong>Start with <em>Bakemonogatari</em> (15 episodes — not 12), then watch the three <em>Kizumonogatari</em> films, then continue in release order:</strong> <em>Nisemonogatari</em> → <em>Nekomonogatari (Black)</em> → <em>Monogatari Series Second Season</em> → <em>Hanamonogatari</em> → <em>Tsukimonogatari</em> → <em>Owarimonogatari</em> → <em>Koyomimonogatari</em> → <em>Owarimonogatari Season 2</em> → <em>Zoku Owarimonogatari</em> → <em>Off &amp; Monster Season</em>. Do not start in chronological (story-timeline) order: the series withholds its origin story on purpose, and watching it first flattens reveals the early episodes are built around. This is the same release-versus-chronology principle as our <a href="/posts/release-order-vs-chronological-order/">release order vs chronological order guide</a>, applied to the franchise that tests it hardest.</p>
+<div class="route-picker">
+<h2>Pick your Monogatari route</h2>
+<label for="mono-route">I want…</label>
+<select id="mono-route">
+<option value="beginner">The beginner route (recommended first watch)</option>
+<option value="shortest">The shortest honest route</option>
+<option value="release">Pure release order, exactly as it aired</option>
+<option value="taster">Just a taster before committing</option>
+</select>
+<p id="mono-out" aria-live="polite"></p>
+<button type="button" id="mono-copy">Copy my route</button>
+<p class="muted">Your pick is saved on this device only. Free · no sign-up · spoiler-safe routes.</p>
+</div>
+<script>
+(function(){var R={beginner:"Bakemonogatari (15) → Kizumonogatari films I–III (or Koyomi Vamp) → Nisemonogatari (11) → Nekomonogatari (Black) (4) → Second Season → Hanamonogatari (5) → Tsukimonogatari (4) → Owarimonogatari (13) → Koyomimonogatari (12 shorts) → Owarimonogatari S2 (7) → Zoku Owarimonogatari (6) → Off & Monster Season.",shortest:"Bakemonogatari (15) → Kizumonogatari: Koyomi Vamp (one 144-minute recut instead of three films) → Nisemonogatari → Nekomonogatari (Black) → Second Season → Tsukimonogatari → Owarimonogatari → Koyomimonogatari → Owarimonogatari S2 → Zoku Owarimonogatari. Save Hanamonogatari and Off & Monster Season for later; skip recap episodes.",release:"Bakemonogatari (15) → Nisemonogatari (11) → Nekomonogatari (Black) (4) → Second Season → Hanamonogatari (5) → Tsukimonogatari (4) → Owarimonogatari (13) → Kizumonogatari films I–III → Koyomimonogatari (12 shorts) → Owarimonogatari S2 (7) → Zoku Owarimonogatari (6) → Off & Monster Season.",taster:"Bakemonogatari only (15 episodes, about 6 hours). If the dialogue-driven style has not clicked by episode 5, Monogatari is probably not for you — and that is a fine answer."};
+var s=document.getElementById('mono-route'),o=document.getElementById('mono-out');
+function show(){o.textContent=R[s.value];try{localStorage.setItem('awo-mono-route',s.value);}catch(e){}}
+try{var v=localStorage.getItem('awo-mono-route');if(v&&R[v])s.value=v;}catch(e){}
+s.addEventListener('change',show);show();
+document.getElementById('mono-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText('Monogatari watch order: '+R[s.value]);this.textContent='Copied';});})();
+</script>
+<h2>Why Bakemonogatari first, even though it is not first in the timeline</h2>
+<p><em>Bakemonogatari</em> (2009–2010) opens with Koyomi Araragi already half-vampire, helping classmates with supernatural "oddities", and it only hints at the spring break that made him that way. That mystery is deliberate: the origin story, <em>Kizumonogatari</em>, was written as the second book but animated as films in 2016–2017, years later. Every serious guide the Wire desk checked lands in one of two camps — pure release order, or the beginner route above that moves <em>Kizumonogatari</em> up to second place (its novel position). Both agree on the two things that matter: <em>Bakemonogatari</em> first, and never chronological order on a first watch. One practical warning: episodes 13–15 of <em>Bakemonogatari</em> originally streamed online rather than airing on TV, so some catalogues list only 12 episodes. If your service shows 12, you are missing the end of the Tsubasa Cat arc — find a listing with all 15.</p>
+<h2>Where the Kizumonogatari films fit</h2>
+<p>The trilogy — <em>Tekketsu</em>, <em>Nekketsu</em> and <em>Reiketsu</em> (2016–2017, roughly 64 + 69 + 83 minutes) — tells the spring-break origin: how Araragi met the vampire Kiss-shot and what it cost him. In release order it sits after <em>Owarimonogatari</em>; in the beginner route it goes straight after <em>Bakemonogatari</em>, which is where the novels put it and where its payoffs land hardest. The 2024 film <em>Kizumonogatari: Koyomi Vamp</em> re-edits the trilogy into a single 144-minute movie — an honest shortcut that loses some breathing room but no plot. Pick the trilogy if you have the evening, <em>Koyomi Vamp</em> if you do not; do not watch both back to back.</p>
+<h2>The full route, entry by entry</h2>
+<p><strong>1. Bakemonogatari (15 episodes).</strong> Five oddity arcs; the introduction to Araragi, Hitagi Senjougahara and the series' rapid-fire dialogue style. <strong>2. Kizumonogatari films I–III</strong> (or <em>Koyomi Vamp</em>). The origin. <strong>3. Nisemonogatari (11).</strong> Araragi's sisters, and the introduction of con-man Kaiki Deishuu. <strong>4. Nekomonogatari (Black) (4).</strong> A Golden Week flashback about Tsubasa Hanekawa. <strong>5. Monogatari Series Second Season.</strong> Five arcs that widen the cast — listings vary between 23 and 26 episodes depending on whether recap episodes and <em>Hanamonogatari</em> are folded in, so navigate by arc name, not episode count. <strong>6. Hanamonogatari (5)</strong> and <strong>7. Tsukimonogatari (4)</strong> — shorter entries that aired as specials. <strong>8. Owarimonogatari (13).</strong> The mystery of Ougi and the Sodachi arc. <strong>9. Koyomimonogatari (12 short episodes).</strong> One brief story per month of Araragi's final school year; the last two set up the finale, so do not skip this one. <strong>10. Owarimonogatari Season 2 (7)</strong> and <strong>11. Zoku Owarimonogatari (6)</strong> close the main school-era story. <strong>12. Off &amp; Monster Season (from 2024)</strong> continues with side stories and college-era material — watch it last, and expect new entries to keep appearing.</p>
+<h2>Release vs beginner vs chronological, honestly</h2>
+<div class="table-scroll"><table class="binge-table">
+<thead><tr><th>Route</th><th>What changes</th><th>Wire desk verdict</th></tr></thead>
+<tbody>
+<tr><td><strong>Beginner (novel-hybrid)</strong></td><td>Kizumonogatari moved to second place</td><td>Recommended first watch — origin lands while Bake is fresh</td></tr>
+<tr><td><strong>Pure release order</strong></td><td>Kizumonogatari after Owarimonogatari, as aired</td><td>Also fine — how long-time fans experienced it; origin withheld for years</td></tr>
+<tr><td><strong>Chronological order</strong></td><td>Story timeline from Kizumonogatari onwards</td><td>Rewatch only — spoils reveals the early arcs are built around</td></tr>
+</tbody></table></div>
+<p>One honest content note before you start: Monogatari is dialogue-heavy, visually experimental, and contains fanservice that not every viewer will be comfortable with. It is a talk-first series, not an action series. If that is not your taste, our <a href="/posts/anime-with-zero-filler-finished-series/">zero-filler finished series list</a> has tighter options, and <a href="/posts/fate-watch-order-honest-three-routes/">the Fate three-route guide</a> covers the other franchise famous for confusing orders.</p>
+<h2>Watching legally</h2>
+<p>Monogatari's catalogue is split by entry and territory — Crunchyroll carries much of it in many regions, while the films have historically sat on rental or separate services. Search each title inside the apps available in your country rather than assuming one subscription covers the whole route, and confirm <em>Bakemonogatari</em> shows 15 episodes before you start. For season charts, see our sister site <a href="https://animint.pages.dev" target="_blank" rel="noopener">AniMint</a>; for where-to-watch basics in Pakistan, see <a href="/posts/where-to-watch-anime-legally-pakistan/">where to watch anime legally in Pakistan</a>.</p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What order should I watch Monogatari in as a beginner?","acceptedAnswer":{"@type":"Answer","text":"Bakemonogatari (all 15 episodes) first, then the three Kizumonogatari films, then release order: Nisemonogatari, Nekomonogatari (Black), Second Season, Hanamonogatari, Tsukimonogatari, Owarimonogatari, Koyomimonogatari, Owarimonogatari Season 2, Zoku Owarimonogatari, and Off & Monster Season."}},{"@type":"Question","name":"Should I watch Monogatari in chronological order?","acceptedAnswer":{"@type":"Answer","text":"Not on a first watch. The series withholds its origin story on purpose; chronological order spoils reveals the early arcs are built around. It is a rewatch structure."}},{"@type":"Question","name":"Does Bakemonogatari have 12 or 15 episodes?","acceptedAnswer":{"@type":"Answer","text":"15. Episodes 13-15 originally streamed online instead of airing on TV, so some catalogues list only 12 and cut off the end of the Tsubasa Cat arc."}}]}</script>
+<p class="src">Sources: episode counts and release sequence cross-checked against published Monogatari watch-order guides (primetimeanime, animebrief, hoshika, animeexplore), 15 Dec 2026. Second Season counts vary by listing (23–26) depending on recaps; navigate by arc name. Route recommendation is editorial judgement, labelled as such. Checked on 15 Dec 2026.</p>
+"""))
+
+POSTS.append(dict(
+ slug="dragon-ball-watch-order-kai-gt-super",
+ title="Dragon Ball Watch Order: Z or Kai, and Can You Skip GT?",
+ desc="Dragon Ball in order: original (153), Z (291) or Kai, Super (131), Broly and Super Hero — whether you need the original first, and why GT is safe to skip.",
+ cats=["watch-orders", "filler-guides"], franchise="Dragon Ball", checked="15 Dec 2026", checked_iso="2026-12-15",
+ lede="Eight series and films stacked across four decades, one of them a dead end. The honest Dragon Ball route: original, then Kai (or Z), then Super and its films — GT optional, always.",
+ body="""
+<h2>Answer in 10 seconds</h2>
+<p><strong>Watch <em>Dragon Ball</em> (153 episodes) → <em>Dragon Ball Z Kai</em> (the filler-trimmed recut of Z) → <em>Dragon Ball Super</em> (131 episodes) → the films <em>Super: Broly</em> and <em>Super: Super Hero</em>.</strong> <em>Dragon Ball Daima</em> (20 episodes) slots in after the Buu saga or at the end. <em>Dragon Ball GT</em> (64 episodes) is a non-canon alternate continuation — safe to skip, watch later only if you are curious. And yes, start with the original series if you can: you <em>can</em> start at Z, but you will meet an adult Goku whose childhood, friendships and rivals were earned in the 153 episodes before it.</p>
+<div class="route-picker">
+<h2>Pick your Dragon Ball route</h2>
+<label for="db-route">I want…</label>
+<select id="db-route">
+<option value="recommended">The recommended route (Kai, modern pace)</option>
+<option value="original">The original broadcast experience (Z, not Kai)</option>
+<option value="fastest">Fastest honest route to Super</option>
+<option value="complete">Everything, including GT and Daima</option>
+</select>
+<p id="db-out" aria-live="polite"></p>
+<button type="button" id="db-copy">Copy my route</button>
+<p class="muted">Your pick is saved on this device only. Free · no sign-up · spoiler-safe routes.</p>
+</div>
+<script>
+(function(){var R={recommended:"Dragon Ball (153) → Dragon Ball Z Kai incl. The Final Chapters → Dragon Ball Super (131) → Super: Broly → Super: Super Hero. Daima (20) after Kai or at the end. Skip GT.",original:"Dragon Ball (153) → Dragon Ball Z (291, skip the Garlic Jr. saga if pacing drags) → Dragon Ball Super (131) → Super: Broly → Super: Super Hero. Daima optional; GT optional alternate ending.",fastest:"Dragon Ball Z Kai incl. The Final Chapters → Dragon Ball Super (131) → Super: Broly → Super: Super Hero. You skip Goku's childhood — survivable, but the original 153 are adventure, not homework.",complete:"Dragon Ball (153) → Z Kai (or Z) → Daima (20) → Battle of Gods + Resurrection 'F' films (optional, retold in Super) → Super (131) → Broly → Super Hero → GT (64) last, as an alternate timeline."};
+var s=document.getElementById('db-route'),o=document.getElementById('db-out');
+function show(){o.textContent=R[s.value];try{localStorage.setItem('awo-db-route',s.value);}catch(e){}}
+try{var v=localStorage.getItem('awo-db-route');if(v&&R[v])s.value=v;}catch(e){}
+s.addEventListener('change',show);show();
+document.getElementById('db-copy').addEventListener('click',function(){if(navigator.clipboard)navigator.clipboard.writeText('Dragon Ball watch order: '+R[s.value]);this.textContent='Copied';});})();
+</script>
+<h2>Do you need to watch Dragon Ball before Z?</h2>
+<p>Strictly, no — Z reintroduces everyone quickly, and millions of viewers started there. Practically, yes. The original <em>Dragon Ball</em> (1986–1989, 153 episodes) is Goku's childhood: meeting Bulma, the first Dragon Ball hunt, the martial-arts tournaments, and the friendships Z assumes you already care about. It is an adventure-comedy that gradually becomes a fighting series, and the shift into Z's alien wars lands much harder when you have seen the years before it. The one jump the Wire desk advises against is straight into <em>Super</em>: it assumes you know how every Z saga ended. If 1980s pacing defeats you, starting at Kai is survivable — starting at Super is not.</p>
+<h2>Z or Kai: choose one, not both</h2>
+<div class="table-scroll"><table class="binge-table">
+<thead><tr><th></th><th>Dragon Ball Z (1989–1996)</th><th>Dragon Ball Z Kai (2009–2015)</th></tr></thead>
+<tbody>
+<tr><td><strong>Length</strong></td><td>291 episodes</td><td>About 159–167 episodes depending on the cut (Japanese vs international episode splits differ)</td></tr>
+<tr><td><strong>Filler</strong></td><td>Full anime-original arcs, e.g. Garlic Jr.</td><td>Almost none — a recut that follows the manga closely</td></tr>
+<tr><td><strong>Pacing</strong></td><td>Original broadcast pacing, long power-up stretches</td><td>Modern, tighter; same story beats</td></tr>
+<tr><td><strong>Pick it if</strong></td><td>You want the version a generation grew up with, extra material included</td><td>It is your first watch and you want the story at a modern pace</td></tr>
+</tbody></table></div>
+<p>Kai is not a sequel to Z — it is the same Saiyan-to-Buu story re-edited, including <em>The Final Chapters</em> for the Buu saga. Watching both back to back means watching the same sagas twice. First watch: Kai. Nostalgia watch: Z, with permission to skip the Garlic Jr. saga and the slowest Snake Way stretches.</p>
+<h2>Where Super, Daima, GT and the films fit</h2>
+<p><strong>Dragon Ball Super (2015–2018, 131 episodes)</strong> continues after Z/Kai. Its opening arcs re-tell the films <em>Battle of Gods</em> (2013) and <em>Resurrection 'F'</em> (2015), so those two films are optional — watch them instead of Super's first arcs if you prefer, not as well as. After Super's Tournament of Power, the canon films continue the story: <strong><em>Super: Broly</em></strong>, then <strong><em>Super: Super Hero</em></strong>. <strong>Dragon Ball Daima (2024–2025, 20 episodes)</strong> is a side-quest set right after Buu's defeat, before Super's gods enter the picture — watch it after Z/Kai or save it for the end; either placement works. <strong>Dragon Ball GT (1996–1997, 64 episodes)</strong> was an anime-original sequel made without the manga's later direction, and Super's timeline does not fold it in: treat it as an alternate ending, watch last if at all, and never let it block the main route. The older Z-era films are side stories in the same way as the <a href="/posts/naruto-shippuden-boruto-complete-order/">Naruto films</a> — enjoyable, never required.</p>
+<h2>Watching legally in South Asia</h2>
+<p>Dragon Ball's catalogue is split by series and country — Crunchyroll carries much of the franchise in Pakistan and India, and Netflix carries portions in several regional catalogues, with Kai and the original series not always on the same service. Check which Z-era version your service actually lists before subscribing, since "Dragon Ball Z" and "Dragon Ball Z Kai" are separate listings. For the general legal picture, see <a href="/posts/where-to-watch-anime-legally-pakistan/">where to watch anime legally in Pakistan</a>, and for another franchise where the order question is really a routes question, see <a href="/posts/fate-watch-order-honest-three-routes/">the Fate guide</a>.</p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to watch Dragon Ball before Z?","acceptedAnswer":{"@type":"Answer","text":"Strictly no, practically yes. Z reintroduces everyone, but the original 153 episodes earn the friendships and rivalries Z assumes. Starting at Kai is survivable; starting at Super is not."}},{"@type":"Question","name":"Should I watch Dragon Ball Z or Kai?","acceptedAnswer":{"@type":"Answer","text":"Choose one. Kai is a filler-trimmed recut of the same story (about 159-167 episodes depending on cut, vs Z's 291). First watch: Kai. Nostalgia watch: Z."}},{"@type":"Question","name":"Can I skip Dragon Ball GT?","acceptedAnswer":{"@type":"Answer","text":"Yes. GT (64 episodes) is a non-canon alternate continuation that Super's timeline does not include. Watch it last, only if curious."}}]}</script>
+<p class="src">Sources: series lengths and placement cross-checked against published Dragon Ball watch-order guides (animeinorder, comicbookco, aniphoria, animebound), 15 Dec 2026. Kai episode totals vary by cut (159–167); the range is stated rather than a single false-precise figure. Route recommendation is editorial judgement, labelled as such. Checked on 15 Dec 2026.</p>
+"""))
+
 POST_BY_SLUG = {p["slug"]: p for p in POSTS}
-FRANCHISES = ["One Piece", "Naruto", "Bleach", "Demon Slayer", "Jujutsu Kaisen", "Attack on Titan", "Fate"]
+FRANCHISES = ["One Piece", "Naruto", "Bleach", "Demon Slayer", "Jujutsu Kaisen", "Attack on Titan", "Fate", "Monogatari", "Dragon Ball"]
 
 # Binge maths — every figure below is stated in this site's own verified posts.
 # (franchise, total episodes, pure-filler episodes, note)
@@ -304,6 +430,10 @@ FAQS = [
      "Pick one — they tell the same arc. The TV version (season 2, episodes 1–7) adds one entirely original episode about Rengoku; the 117-minute film flows better in a single sitting. Watching both back-to-back means watching the same story twice."),
     ("Where can I watch anime legally in Pakistan?",
      "Crunchyroll (deepest catalogue and simulcasts), Netflix (mainstream shelf and films), Amazon Prime Video (a smaller selection), and free official YouTube channels — Muse Asia and Ani-One Asia stream full licensed episodes with subtitles. Availability is per country and per title, so check inside the app."),
+    ("What order should I watch Monogatari in?",
+     "Bakemonogatari first — all 15 episodes, not the 12 some catalogues list — then the three Kizumonogatari films, then release order through Nisemonogatari, Second Season and the rest. Chronological order is a rewatch structure; on a first watch it spoils reveals the early arcs are built around."),
+    ("Do I need to watch Dragon Ball before Z, and can I skip GT?",
+     "You can start at Z, but the original 153 episodes earn everything Z assumes, so start there if you can. Take Z as Kai for a modern pace. GT is a non-canon alternate continuation — safe to skip, watch last only if curious."),
     ("Is there a complete legal Hindi dub of One Piece, Naruto or Bleach?",
      "No. Hindi dubs exist legally for a selection of popular titles on Netflix and Crunchyroll, but no legal service offers a complete Hindi dub of any of those three long franchises. Any site promising one is unlicensed."),
 ]
@@ -377,6 +507,12 @@ def _crumb_schema(path, title):
                 {"@type": "ListItem", "position": 2, "name": name, "item": BASE + path}]}
     return '<script type="application/ld+json">' + json.dumps(data) + '</script>\n'
 
+def _brand_schema():
+    data = {"@context": "https://schema.org", "@type": "WebSite", "name": "Anime Watch Order",
+            "url": BASE + "/", "publisher": {"@type": "Organization", "name": "Anime Watch Order",
+            "logo": {"@type": "ImageObject", "url": BASE + "/logo.png"}}}
+    return '<script type="application/ld+json">' + json.dumps(data) + '</script>\n'
+
 def head(title, desc, path, extra="", noindex=False):
     title, desc = _seo_fix_11dec(title, desc, path)
     if path == "/saved/": noindex = True  # personal list, no search value
@@ -400,19 +536,19 @@ gtag('js', new Date());
 gtag('config', 'G-VVH6C7BLEX');
 </script>
 {canon}
-<meta property="og:site_name" content="{SITE}">
+<meta property="og:site_name" content="Anime Watch Order">
 <meta property="og:type" content="{'article' if path.startswith('/posts/') else 'website'}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{BASE}{path}">
-<meta property="og:image" content="{BASE}/assets/og.png">
+<meta property="og:image" content="{BASE}/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Anime Watch-Order Wire">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{BASE}/assets/og.png">
+<meta name="twitter:image" content="{BASE}/og-image.png">
 <meta name="theme-color" content="{ACCENT}">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -425,7 +561,7 @@ gtag('config', 'G-VVH6C7BLEX');
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
-{_crumb_schema(path, title) if not noindex else ""}{extra}</head>
+{_crumb_schema(path, title) if not noindex else ""}{_brand_schema()}{extra}</head>
 """
 
 def header(current=""):
@@ -580,8 +716,8 @@ def website_schema():
 
 def article_schema(p, path):
     data = {"@context": "https://schema.org", "@type": "Article",
-            "headline": p["title"], "description": p["desc"], "url": BASE + path, "image": BASE + "/assets/og.png",
-            "datePublished": CHECKED_ISO, "dateModified": CHECKED_ISO, "inLanguage": "en",
+            "headline": p["title"], "description": p["desc"], "url": BASE + path, "image": BASE + "/og-image.png",
+            "datePublished": p.get("checked_iso", CHECKED_ISO), "dateModified": p.get("checked_iso", CHECKED_ISO), "inLanguage": "en",
             "author": {"@type": "Organization", "name": "The Wire desk"},
             "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/"},
             "isPartOf": {"@type": "Blog", "name": SITE, "url": BASE + "/"}}
@@ -603,7 +739,7 @@ def post_card(p):
             f'<span class="post-franchise">{p["franchise"]}</span>'
             f'<span class="post-title">{p["title"]}</span>'
             f'<span class="post-lede">{p["lede"]}</span>'
-            f'<span class="post-meta">Checked {CHECKED} · The Wire desk</span></a>'
+            f'<span class="post-meta">Checked {p.get("checked", CHECKED)} · The Wire desk</span></a>'
             f'{save_button(p)}</div>')
 
 IN_CONTENT_AD = '<div class="ad-slot in-content-slot" data-slot="in-content"></div>'
@@ -688,7 +824,7 @@ def page_home():
 </main>
 {directory_section()}
 {footer()}"""
-    extra = blog_schema() + website_schema() + faq_schema() + '<script src="/assets/js/search.js" defer></script>\n<script src="/assets/js/binge.js" defer></script>\n'
+    extra = blog_schema() + faq_schema() + '<script src="/assets/js/search.js" defer></script>\n<script src="/assets/js/binge.js" defer></script>\n'
     return head(title, desc, "/", extra) + body
 
 def page_post(p):
@@ -706,11 +842,12 @@ def page_post(p):
   <p class="crumb"><a href="/">Home</a> / {cat_chips(p)}</p>
   <h1>{p["title"]}</h1>
   <p class="lede">{p["lede"]}</p>
-  <p class="byline">By the Wire desk · Checked on {CHECKED} · Franchise: {p["franchise"]}</p>
+  <p class="byline">By the Wire desk · Checked on {p.get("checked", CHECKED)} · Franchise: {p["franchise"]}</p>
   {save_button(p, " save-btn-article")}
   {inject_in_content(p["body"].strip())}
   <aside class="source-box"><h2>Sources</h2><p>Episode and filler facts checked on {CHECKED} against <a href="https://www.animefillerlist.com/" target="_blank" rel="noopener">Anime Filler List</a> and publisher episode listings. Streaming availability changes by country and month — confirm inside the app for your country before you subscribe.</p></aside>
 </article>
+{'' if p["slug"] == "release-order-vs-chronological-order" else '<section class="wrap"><p><a href="/posts/release-order-vs-chronological-order/">Release order vs chronological order — the general rule behind this guide</a></p></section>'}
 <section class="wrap">
   <h2>More from the Wire desk</h2>
   <div class="post-grid">{related}</div>
@@ -1060,14 +1197,13 @@ def main():
     write("assets/js/search.js", JS_SEARCH)
     write("assets/js/binge.js", JS_BINGE)
     write("assets/js/saved.js", JS_SAVED)
-    write("favicon.svg", FAVICON)
-    write("logo.svg", FAVICON)
-    write("manifest.webmanifest", MANIFEST)
+    # favicon.svg / logo.svg / manifest.webmanifest carry the 13 Dec brand
+    # artwork; the generator must not overwrite them (fault fixed 15 Dec).
     index = [{"title": p["title"], "desc": p["desc"], "franchise": p["franchise"],
               "categories": [CATEGORIES[c][0] for c in p["cats"]],
               "url": f'/posts/{p["slug"]}/', "checked": CHECKED} for p in POSTS]
     write("search-index.json", json.dumps(index, indent=1))
-    items = "".join(f'  <url><loc>{BASE}{u}</loc><lastmod>2026-12-11</lastmod></url>\n' for u in urls if u != "/saved/")
+    items = "".join(f'  <url><loc>{BASE}{u}</loc><lastmod>2026-12-15</lastmod></url>\n' for u in urls if u != "/saved/")
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + items + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     write(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)
