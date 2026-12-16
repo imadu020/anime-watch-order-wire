@@ -771,11 +771,11 @@ def page_home():
 <main>
 <section class="hero">
   <div class="wrap">
-    <p class="hero-kicker">The Wire desk · Checked {CHECKED}</p>
     <h1>Start any long anime tonight — <span class="hl">in the right order, filler skipped.</span></h1>
-    <p class="lede">Watch orders, filler lists and legal where-to-watch for the franchises that run to hundreds of episodes — written for viewers in Pakistan, India and the UAE, with Hindi-dub status stated honestly and legal streaming links only.</p>
-    <p class="hero-free">{len(POSTS)} watch-order guides · free to read · no sign-up</p>
+    <p class="lede">Watch orders and filler lists for franchises with hundreds of episodes. Hindi-dub status stated honestly, legal streaming links only. Checked 5 Dec 2026.</p>
+    <p class="hero-free">{len(POSTS)} watch-order guides, free to read</p>
     <p class="hero-note">The Wire covers the franchises it has published guides for, not every anime.</p>
+    <ol class="order-strip"><li>Pick your franchise</li><li>Follow the order</li><li>Skip the filler</li></ol>
     <div class="search-box">
       <label for="site-search">Search the Wire</label>
       <input type="search" id="site-search" placeholder="Try: One Piece filler, Mugen Train, Pakistan…" autocomplete="off">
@@ -1085,6 +1085,23 @@ h1,h2{text-wrap:balance}
 @media (max-width:640px){html{scroll-padding-top:132px}.binge-table th,.binge-table td{padding:7px 9px;font-size:.88rem}.binge-calc{padding:20px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.post-card:hover,.related-card:hover,.save-btn:hover,.franchise-chip:hover,.closing-cta:hover{transform:none}}
 .source-box{border:2px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:16px 20px;margin:28px 0;background:#fff}.source-box h2{margin:.1em 0 .4em;font-size:1.15rem}
+
+/* DESIGN REBUILD 16DEC — Anime Watch-Order Wire: episode-strip identity.
+   Light canvas, violet masthead, numbered order steps (real structure). */
+.site-header{border-bottom:4px solid var(--accent)}
+.hero{background:#fff;color:var(--ink);padding:36px 0 40px}
+.hero-kicker{display:none}
+.hero h1{color:var(--ink);font-size:clamp(2.2rem,4.4vw,3.2rem);line-height:1.24;max-width:19ch}
+.hero h1 .hl{background:var(--accent);color:#fff;padding:.02em .16em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero .lede{color:#333;max-width:58ch;font-size:1.08rem}
+.hero-free{font-weight:800;color:var(--accent)}
+.hero-note{color:#555}
+.hero input[type=search]{border:2px solid var(--ink);border-radius:10px}
+.order-strip{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 4px;padding:0;list-style:none;counter-reset:step}
+.order-strip li{counter-increment:step;display:flex;align-items:center;gap:10px;font-weight:700;border:2px solid var(--line);border-radius:999px;padding:8px 18px 8px 8px;background:#fff}
+.order-strip li::before{content:counter(step);background:var(--accent);color:#fff;font-weight:800;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.eyebrow{display:none}
+.franchise-chip{border-radius:999px}
 """
 
 JS_SEARCH = """(function(){
@@ -1180,7 +1197,7 @@ def fix_ads_html(html, site):
     import re as _re
     # cache-bust loader + stylesheet so the fix reaches returning visitors
     html = _re.sub(r'ads\.js(\?v=[^"\']*)?', 'ads.js?v=adsfix16', html)
-    html = _re.sub(r'style\.css(\?v=[^"\']*)?', 'style.css?v=adsfix16', html)
+    html = _re.sub(r'style\.css(\?v=[^"\']*)?', 'style.css?v=design16', html)
     if 'ad-slot' not in html:
         return html
     NATIVE = '<div class="ad-slot native-slot" data-slot="native"></div>'
