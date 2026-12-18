@@ -559,8 +559,8 @@ gtag('config', 'G-VVH6C7BLEX');
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css?v=rounded18">
 {_crumb_schema(path, title) if not noindex else ""}{_brand_schema()}{extra}</head>
 """
 
@@ -1037,7 +1037,7 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 
 /* === Design Elevation (kit) — #4527A0 as field; identity hex unchanged === */
 :root{--brand:#4527A0;--brand-deep:#22104F;--brand-ink:#311B72;--tint-1:color-mix(in srgb,var(--brand) 7%,#fff);--tint-2:color-mix(in srgb,var(--brand) 14%,#fff);--line-c:color-mix(in srgb,var(--brand) 18%,#fff);--sh-1:0 1px 2px rgba(34,16,79,.06),0 10px 30px -12px rgba(34,16,79,.18);--sh-2:0 2px 4px rgba(34,16,79,.08),0 24px 48px -16px rgba(34,16,79,.28);--r-s:10px;--r-m:14px;--r-l:20px;--r-pill:999px}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16.5px}
+body{font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16.5px}
 .wrap{max-width:1180px;padding:0 24px}
 h1{font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-.025em;line-height:1.08}
 h2{font-size:clamp(1.7rem,3.2vw,2.4rem);letter-spacing:-.02em;line-height:1.15}
@@ -1197,7 +1197,7 @@ def fix_ads_html(html, site):
     import re as _re
     # cache-bust loader + stylesheet so the fix reaches returning visitors
     html = _re.sub(r'ads\.js(\?v=[^"\']*)?', 'ads.js?v=adsfix16', html)
-    html = _re.sub(r'style\.css(\?v=[^"\']*)?', 'style.css?v=design16', html)
+    html = _re.sub(r'style\.css(\?v=[^"\']*)?', 'style.css?v=rounded18', html)
     if 'ad-slot' not in html:
         return html
     NATIVE = '<div class="ad-slot native-slot" data-slot="native"></div>'
@@ -1399,7 +1399,7 @@ def main():
     emit("about/index.html", page_about(), "/about/")
     emit("privacy/index.html", page_privacy(), "/privacy/")
     write("404.html", page_404())
-    write("assets/css/style.css", CSS)
+    write("assets/css/style.css", CSS + '\n/* HUMAN TYPE ROUNDED 18Dec: Nunito ExtraBold headings/logo, plain body, sentence-case eyebrows */\nbody{font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}\nh1,h2,h3,h4,.logo,.brand,.site-title,.hero-title{font-family:"Nunito","Source Sans 3",system-ui,sans-serif!important;font-weight:800!important;letter-spacing:-.01em!important;line-height:1.12}\nh1 .hl,h1 .accent,h1 span,h2 .hl,h2 .accent{color:inherit!important;background:none!important;-webkit-text-fill-color:currentColor}\n.eyebrow,.kicker,.overline{text-transform:none!important;letter-spacing:0!important;font-family:"Nunito","Source Sans 3",sans-serif;font-weight:700}\n.btn,button{font-family:"Nunito","Source Sans 3",sans-serif;font-weight:700}\n')
     write("assets/js/search.js", JS_SEARCH)
     write("assets/js/binge.js", JS_BINGE)
     write("assets/js/saved.js", JS_SAVED)

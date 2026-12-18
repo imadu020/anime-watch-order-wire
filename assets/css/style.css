@@ -90,7 +90,7 @@ p{margin:.55em 0}.lede{font-size:1.12rem;max-width:800px}.muted{color:var(--mute
 
 /* === Design Elevation (kit) — #4527A0 as field; identity hex unchanged === */
 :root{--brand:#4527A0;--brand-deep:#22104F;--brand-ink:#311B72;--tint-1:color-mix(in srgb,var(--brand) 7%,#fff);--tint-2:color-mix(in srgb,var(--brand) 14%,#fff);--line-c:color-mix(in srgb,var(--brand) 18%,#fff);--sh-1:0 1px 2px rgba(34,16,79,.06),0 10px 30px -12px rgba(34,16,79,.18);--sh-2:0 2px 4px rgba(34,16,79,.08),0 24px 48px -16px rgba(34,16,79,.28);--r-s:10px;--r-m:14px;--r-l:20px;--r-pill:999px}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16.5px}
+body{font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16.5px}
 .wrap{max-width:1180px;padding:0 24px}
 h1{font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-.025em;line-height:1.08}
 h2{font-size:clamp(1.7rem,3.2vw,2.4rem);letter-spacing:-.02em;line-height:1.15}
@@ -155,3 +155,10 @@ h1,h2{text-wrap:balance}
 .order-strip li::before{content:counter(step);background:var(--accent);color:#fff;font-weight:800;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
 .eyebrow{display:none}
 .franchise-chip{border-radius:999px}
+
+/* HUMAN TYPE ROUNDED 18Dec: Nunito ExtraBold headings/logo, plain body, sentence-case eyebrows */
+body{font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3,h4,.logo,.brand,.site-title,.hero-title{font-family:"Nunito","Source Sans 3",system-ui,sans-serif!important;font-weight:800!important;letter-spacing:-.01em!important;line-height:1.12}
+h1 .hl,h1 .accent,h1 span,h2 .hl,h2 .accent{color:inherit!important;background:none!important;-webkit-text-fill-color:currentColor}
+.eyebrow,.kicker,.overline{text-transform:none!important;letter-spacing:0!important;font-family:"Nunito","Source Sans 3",sans-serif;font-weight:700}
+.btn,button{font-family:"Nunito","Source Sans 3",sans-serif;font-weight:700}
